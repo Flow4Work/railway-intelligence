@@ -1,0 +1,139 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Railway",
+      "domain": "railway.com",
+      "visits": 7540000,
+      "mom": -26.94,
+      "search": 13.3,
+      "direct": 65.2,
+      "source": "https://vaneform.com/e/railway-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Render",
+      "domain": "render.com",
+      "visits": 7910000,
+      "mom": -2.15,
+      "search": 16.3,
+      "direct": 69.5,
+      "source": "https://vaneform.com/e/render-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Managed cloud for apps, agents and databases positioned as the modern Heroku alternative; free Hobby tier and team features on Pro."
+    },
+    {
+      "name": "Heroku",
+      "domain": "heroku.com",
+      "visits": 874750,
+      "mom": -3.79,
+      "search": 12.6,
+      "direct": 73.1,
+      "source": "https://vaneform.com/e/heroku-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Salesforce-owned legacy PaaS built on git-push dynos; Railway runs a dedicated migration page at railway.com/heroku."
+    },
+    {
+      "name": "Fly.io",
+      "domain": "fly.io",
+      "visits": 844090,
+      "mom": -11.42,
+      "search": 12.2,
+      "direct": 69.7,
+      "source": "https://vaneform.com/e/fly-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Global micro-VM platform for running app servers close to users; usage-based with a small free allowance."
+    },
+    {
+      "name": "Vercel",
+      "domain": "vercel.com",
+      "visits": 28860000,
+      "mom": -7.61,
+      "search": 12.7,
+      "direct": 69.5,
+      "source": "https://vaneform.com/e/vercel-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Frontend cloud for Next.js and web apps now expanding into agents and AI infrastructure; the benchmark for frontend deploy experience."
+    },
+    {
+      "name": "Netlify",
+      "domain": "netlify.com",
+      "visits": 20660000,
+      "mom": 10.23,
+      "search": 20.9,
+      "direct": 60.8,
+      "source": "https://vaneform.com/e/netlify-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Web platform for frontend deploys, previews and serverless functions with credit-based pricing; the only large peer growing traffic in Nov 2026."
+    },
+    {
+      "name": "Koyeb",
+      "domain": "koyeb.com",
+      "visits": 153340,
+      "mom": -29.02,
+      "search": 30.2,
+      "direct": 54.4,
+      "source": "https://vaneform.com/e/koyeb-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Serverless cloud for apps, APIs and databases on microVMs and GPUs, aimed at developers who want scale-to-zero simplicity."
+    },
+    {
+      "name": "Northflank",
+      "domain": "northflank.com",
+      "visits": 321280,
+      "mom": -18.93,
+      "search": 33.2,
+      "direct": 47.7,
+      "source": "https://vaneform.com/e/northflank-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Self-serve PaaS and bring-your-own-cloud platform for services, jobs and databases, targeting teams with scale and compliance needs."
+    },
+    {
+      "name": "DigitalOcean App Platform",
+      "domain": "digitalocean.com",
+      "visits": 3730000,
+      "mom": -4.46,
+      "search": 19.8,
+      "direct": 62.5,
+      "source": "https://vaneform.com/e/digitalocean-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Managed app hosting inside DigitalOcean's broader cloud of droplets, databases and storage; strong price-led appeal to small teams."
+    },
+    {
+      "name": "Coolify",
+      "domain": "coolify.io",
+      "visits": 316140,
+      "mom": -20.25,
+      "search": 41.3,
+      "direct": 45.7,
+      "source": "https://vaneform.com/e/coolify-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Open-source, self-hostable Heroku/Vercel/Netlify alternative that runs on your own servers, with a paid managed cloud."
+    },
+    {
+      "name": "Dokploy",
+      "domain": "dokploy.com",
+      "visits": 171650,
+      "mom": -8.73,
+      "search": 44.4,
+      "direct": 44.5,
+      "source": "https://vaneform.com/e/dokploy-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Open-source self-hosted PaaS for one-click Docker deploys, with fixed-price cloud server plans."
+    }
+  ]
+}

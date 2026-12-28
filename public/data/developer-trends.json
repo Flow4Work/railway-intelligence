@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-28",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Emerging AI Builder & 2027 Demand",
+    "ko": "떠오르는 AI 빌더·2027 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-27",
+      "2026-12-26"
+    ],
+    "prev": [
+      "2026-10-28",
+      "2026-11-26"
+    ]
+  },
+  "metric": "Google Trends search interest index (5 queries compared, 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 최근 60일 최고치=100), 30일 평균",
+  "tested": 469,
+  "context": "Developers, hosting, AI-builder and SaaS keywords measured on Google Trends Worldwide (en-US) in 5-keyword comparisons, 2026-10-28..2026-12-26. Most developer and coding-tool terms fell over the late-December holiday window (Docker -16.5%, Supabase -19.8%, Vercel -8.2%, Claude Code -18.6%, vibe coding -9.2%, Cursor -18.9%, n8n -12.6%, MCP -5.3%). These five rose cleanly (no zero-gap artifact) and stayed elevated through the final week: OpenAI GPT-6 Astra search wave (astra gpt), Google Antigravity agent-first dev platform, Anthropic Claude Opus release wave (claude opus), and the year-end 2027 planning wave (new year 2027, 2027 predictions). Railway brand terms (railway, railway app, railway pricing) were excluded because Indian Railways searches dominate them or volume is too low to sample; comparison terms (railway vs vercel, railway alternative) had zero prior-period data and were dropped as low-volume artifacts; fading event spikes (aws reinvent, vibecoding, aws reinvent 2026) were excluded.",
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "2027 predictions",
+      "en": "2027 predictions",
+      "ko": "2027 전망",
+      "shortEn": "2027 predictions",
+      "shortKo": "2027 전망",
+      "prev": 4.6,
+      "last": 14.3,
+      "growth": 211.6,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "astra gpt",
+      "en": "Astra GPT",
+      "ko": "아스트라 GPT",
+      "shortEn": "Astra GPT",
+      "shortKo": "아스트라 GPT",
+      "prev": 9.1,
+      "last": 27.7,
+      "growth": 202.9,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "new year 2027",
+      "en": "New year 2027",
+      "ko": "2027 새해",
+      "shortEn": "New year 2027",
+      "shortKo": "2027 새해",
+      "prev": 16.2,
+      "last": 42.3,
+      "growth": 161.3,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "google antigravity",
+      "en": "Google Antigravity",
+      "ko": "구글 앤티그래비티",
+      "shortEn": "Antigravity",
+      "shortKo": "앤티그래비티",
+      "prev": 12.9,
+      "last": 22.5,
+      "growth": 74.9,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "claude opus",
+      "en": "Claude Opus",
+      "ko": "클로드 오퍼스",
+      "shortEn": "Claude Opus",
+      "shortKo": "클로드 오퍼스",
+      "prev": 12.4,
+      "last": 15.8,
+      "growth": 26.8,
+      "breakout": false
+    }
+  ]
+}

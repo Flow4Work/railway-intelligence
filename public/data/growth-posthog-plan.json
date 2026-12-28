@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://railway.com/careers/growth-marketer",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "landing_view",
+      "First visible landing page per session",
+      "client",
+      "locale,utm_source,experiment_variant"
+    ],
+    [
+      "template_page_view",
+      "Template detail page viewed",
+      "client",
+      "template_slug,locale,referrer"
+    ],
+    [
+      "lead_email_captured",
+      "Email submitted on a template or docs page",
+      "server",
+      "source_page,lead_magnet,utm_campaign"
+    ],
+    [
+      "signup_started",
+      "Signup form opened",
+      "client",
+      "entry_page,lead_id,referral_code"
+    ],
+    [
+      "signup_completed",
+      "Account created",
+      "server",
+      "signup_method,referral_code,campaign"
+    ],
+    [
+      "project_created",
+      "First project created in the workspace",
+      "server",
+      "template_slug,plan,referral_code"
+    ],
+    [
+      "first_deploy_succeeded",
+      "First successful deploy of a service",
+      "server",
+      "template_slug,source_repo,agent_used"
+    ],
+    [
+      "upgrade_started",
+      "Checkout for Hobby or Pro opened",
+      "client",
+      "plan,from_plan,referral_code"
+    ],
+    [
+      "subscription_paid",
+      "Paid plan activated",
+      "server",
+      "plan,mrr,referral_code"
+    ],
+    [
+      "creator_link_click",
+      "Creator or partner referral link clicked",
+      "client",
+      "partner_id,asset_type,campaign"
+    ],
+    [
+      "onboarding_email_clicked",
+      "Link in a welcome email clicked",
+      "server",
+      "sequence,variant,email_step"
+    ],
+    [
+      "ai_referral_session",
+      "Session arriving from an AI answer engine",
+      "client",
+      "assistant,landing_page,cited_url"
+    ]
+  ]
+}

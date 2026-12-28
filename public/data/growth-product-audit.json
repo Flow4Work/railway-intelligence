@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-28",
+  "source": "https://railway.com",
+  "sourceRead": "2026-12-28T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 10000000,
+  "perkOpens": 5000000,
+  "registeredUsers": 10000000,
+  "livePerks": 5000000,
+  "monthlyVisitors": 7540000,
+  "monthlyOpens": 0,
+  "catalogueCount": 7,
+  "top": [
+    [
+      "railway",
+      508710
+    ],
+    [
+      "railway status",
+      12430
+    ],
+    [
+      "railway hosting",
+      10870
+    ],
+    [
+      "railway pricing",
+      6270
+    ],
+    [
+      "railway login",
+      10420
+    ]
+  ],
+  "issues": [
+    {
+      "id": "developer-count-mismatch",
+      "severity": "medium",
+      "url": "https://railway.com/customers",
+      "title": "Developer count contradicts itself across Railway pages (2M+ vs 5M+)",
+      "titleKo": "Railway 페이지마다 개발자 수가 서로 다릅니다(2M+ vs 5M+).",
+      "reproduce": "Open railway.com/careers, railway.com/customers, railway.com/enterprise and railway.com/careers/growth-marketer and search each page for the user count.",
+      "reproduceKo": "railway.com/careers, railway.com/customers, railway.com/enterprise, railway.com/careers/growth-marketer를 열어 각 페이지에서 사용자 수 문구를 찾아보세요.",
+      "observed": "Careers page says 'shipping weekly to 2,000,000+ users'; the Customers CTA says 'Join nearly 2M+ developers deploying applications effortlessly on Railway'; the Enterprise page says 'trusted by millions'; the Senior Growth Marketer job post says 'With over 5M developers on platform already'.",
+      "observedKo": "채용 페이지는 '2,000,000+ users', 고객 페이지 하단 CTA는 'Join nearly 2M+ developers', 엔터프라이즈 페이지는 'trusted by millions', 시니어 그로스 마케터 공고는 'With over 5M developers on platform already'라고 적고 있습니다.",
+      "impact": "Buyers and AI answer engines see four different sizes for the same company; the biggest number sits only on a job post, so the brand claim looks inflated and cannot be cited confidently.",
+      "impactKo": "구매자와 AI 답변 엔진이 같은 회사의 규모를 네 가지로 다르게 보게 됩니다. 가장 큰 숫자가 채용 공고에만 있어 브랜드 주장이 과장돼 보이고 인용하기 어렵습니다.",
+      "recommendation": "Pick one verified number with an 'as of' date and a source link, then replace the 2M+ copy on careers and customers with it.",
+      "recommendationKo": "검증된 숫자 하나와 기준일·출처 링크를 정한 뒤, 채용·고객 페이지의 2M+ 문구를 그 숫자로 통일하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "zero-deploys-counter",
+      "severity": "medium",
+      "url": "https://railway.com/",
+      "title": "Homepage 'deploys per month' counter ships as '0+' in the HTML",
+      "titleKo": "홈페이지 '월간 배포' 카운터가 HTML에는 '0+'로 들어갑니다.",
+      "reproduce": "Fetch https://railway.com/ without running JavaScript (curl / view-source) and search for 'deploys per month'.",
+      "reproduceKo": "자바스크립트를 실행하지 않고 https://railway.com/ HTML을 받아(curl 또는 소스 보기) 'deploys per month'를 검색하세요.",
+      "observed": "The server-rendered heading is literally '0+ deploys per month (and counting)' (0<!-- -->+ deploys per month). The real number only appears after client-side animation.",
+      "observedKo": "서버가 내려주는 제목이 그대로 '0+ deploys per month (and counting)'(0<!-- -->+ deploys per month)입니다. 실제 숫자는 클라이언트 애니메이션이 실행된 뒤에만 나타납니다.",
+      "impact": "Crawlers, no-JS readers and many AI/AEO agents read '0+ deploys per month' as the stated proof point, right where the page tries to show scale.",
+      "impactKo": "크롤러, JS 없는 리더, 많은 AI/AEO 에이전트가 규모를 보여주려는 자리에서 '월 0+ 배포'를 사실처럼 읽게 됩니다.",
+      "recommendation": "Render a real static fallback such as '10,000,000+ monthly deployments' in the SSR HTML and let the counter animate up to the same figure on the client.",
+      "recommendationKo": "서버 HTML에 '10,000,000+ monthly deployments' 같은 실제 폴백 숫자를 넣고, 클라이언트 애니메이션이 같은 숫자까지 올라가게 하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "compare-pages-offsite",
+      "severity": "medium",
+      "url": "https://railway.com/",
+      "title": "Footer 'Compare' links send Render, Fly.io and Vercel to docs subdomain while Heroku gets an on-site landing page",
+      "titleKo": "푸터 'Compare'에서 Heroku만 자사 랜딩 페이지로, Render·Fly.io·Vercel은 문서 서브도메인으로 보냅니다.",
+      "reproduce": "Open railway.com, inspect the footer Compare column links, then open https://railway.com/render.",
+      "reproduceKo": "railway.com을 열어 푸터 Compare 열의 링크를 확인한 뒤 https://railway.com/render를 열어보세요.",
+      "observed": "Compare → Heroku points to https://railway.com/heroku (200, 'Migrate from Heroku | Railway'), but Render, Fly.io and Vercel point to https://docs.railway.com/maturity/compare-to-render, -compare-to-fly and -compare-to-vercel. https://railway.com/render returns 404.",
+      "observedKo": "Compare → Heroku는 https://railway.com/heroku(200, 'Migrate from Heroku | Railway')로 연결되지만, Render·Fly.io·Vercel은 docs.railway.com/maturity/compare-to-render, compare-to-fly, compare-to-vercel로 연결됩니다. https://railway.com/render는 404입니다.",
+      "impact": "High-intent 'Railway vs Render/Fly/Vercel' traffic is routed into technical docs instead of an on-domain page with social proof and a signup CTA, splitting SEO equity and leaving an inconsistent funnel for three of four named rivals.",
+      "impactKo": "전환 의도가 높은 'Railway vs Render/Fly/Vercel' 검색 유입이 사례·가입 CTA가 있는 자사 페이지가 아니라 기술 문서로 빠집니다. SEO 자산이 분산되고, 4개 비교 대상 중 3개의 퍼널이 불일치합니다.",
+      "recommendation": "Ship railway.com/compare/<rival> landing pages for all four rivals with proof, migration steps and a CTA, and keep the docs pages as the technical deep-dive they link to.",
+      "recommendationKo": "4개 경쟁사 모두에 대해 사례·마이그레이션 절차·CTA를 담은 railway.com/compare/<경쟁사> 랜딩 페이지를 만들고, 문서는 기술 상세 링크로만 유지하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "trustpilot-reputation-gap",
+      "severity": "high",
+      "url": "https://www.trustpilot.com/review/railway.com",
+      "title": "Trustpilot shows 1.9/5 'Poor' from 126 reviews against 4.4/5 on G2",
+      "titleKo": "트러스트파일럿은 126건 기준 1.9/5 'Poor'인데 G2는 4.4/5입니다.",
+      "reproduce": "Open https://www.trustpilot.com/review/railway.com and compare with https://www.g2.com/products/railway/reviews.",
+      "reproduceKo": "https://www.trustpilot.com/review/railway.com을 열어 https://www.g2.com/products/railway/reviews와 비교해보세요.",
+      "observed": "Trustpilot page shows 1.9 'Poor' from 126 reviews, 59% of them 1-star, with notices 'No recent history of asking for reviews' and 'Replied to 42% of negative reviews'. G2 shows 4.4/5 from 99 reviews. A Railway LinkedIn post from Nov 2025 cited Trustpilot at 4.1/5.",
+      "observedKo": "트러스트파일럿 페이지는 126건 기준 1.9 'Poor'에 1점 비중 59%이며, 'No recent history of asking for reviews', 'Replied to 42% of negative reviews' 안내가 붙어 있습니다. G2는 99건 기준 4.4/5입니다. 2025년 11월 Railway 링크드인 글은 트러스트파일럿을 4.1/5로 소개했습니다.",
+      "impact": "'Railway reviews' searches and AI assistants surface a 1.9 score that contradicts the 4.4 G2 rating, and the page itself says reviews may not be representative because nobody is inviting customers.",
+      "impactKo": "'Railway reviews' 검색과 AI 어시스턴트가 G2의 4.4점과 모순되는 1.9점을 보여주며, 페이지 스스로 리뷰를 대표성이 떨어질 수 있다고 안내합니다(리뷰 요청 이력 없음).",
+      "recommendation": "Automate review invites to happy customers after successful deploys, reply to 100% of negative reviews, and surface G2/Product Hunt ratings on-site instead of only in social posts.",
+      "recommendationKo": "배포 성공 후 만족한 고객에게 리뷰 요청을 자동화하고, 부정 리뷰에는 100% 답변하며, G2·Product Hunt 평점을 소셜 글만이 아니라 사이트에도 노출하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "pricing-minimum-usage-wording",
+      "severity": "low",
+      "url": "https://railway.com/pricing",
+      "title": "Plan cards lead with '$5/$20 minimum usage' instead of a readable price and credit rule",
+      "titleKo": "요금 카드가 읽기 쉬운 가격이 아니라 '$5/$20 minimum usage' 문구로 시작합니다.",
+      "reproduce": "Open https://railway.com/pricing and read the Free, Hobby and Pro plan cards.",
+      "reproduceKo": "https://railway.com/pricing를 열어 Free, Hobby, Pro 요금 카드를 읽어보세요.",
+      "observed": "Cards read 'Hobby $5 minimum usage' and 'Pro $20 minimum usage', each followed by 'Includes $5/$20 of monthly usage credits', then 'After credits are used, you'll only be charged for extra resource usage'; the only rate card sits below the fold as per-second CPU/memory/volume rates. G2 reviewers' summary on the product page also flags that usage-based costs are difficult to predict.",
+      "observedKo": "카드에는 'Hobby $5 minimum usage', 'Pro $20 minimum usage'가 먼저 나오고, 'Includes $5/$20 of monthly usage credits', 'After credits are used, you'll only be charged for extra resource usage'가 뒤따릅니다. 초 단위 CPU·메모리 요율표는 아래쪽에 있습니다. G2 리뷰 요약도 사용량 기반 비용 예측이 어렵다는 점을 지적합니다.",
+      "impact": "A first-time buyer cannot tell within the card whether $5/$20 is a subscription fee, a floor, or credit, and must scroll to the rate table to estimate a monthly bill.",
+      "impactKo": "첫 방문자는 카드만 보고 $5/$20이 구독료인지, 최소 사용료인지, 크레딧인지 알 수 없고, 월 청구액을 추정하려면 요율표까지 내려가야 합니다.",
+      "recommendation": "Show a plain price line (e.g. '$5/mo, includes $5 usage credit, then pay-as-you-go') and add a small interactive cost estimator on the pricing page.",
+      "recommendationKo": "'월 $5, 사용 크레딧 $5 포함, 이후 사용량 과금'처럼 단순한 가격 문구를 앞세우고, 요금 페이지에 간단한 비용 계산기를 추가하세요.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "monthly deployments",
+      "labelKo": "월간 배포 수",
+      "display": "10,000,000+",
+      "value": 10000000,
+      "sourceUrl": "https://railway.com/enterprise",
+      "quote": "10,000,000+ Monthly deployments"
+    },
+    {
+      "label": "developers on platform",
+      "labelKo": "플랫폼 개발자",
+      "display": "5M+",
+      "value": 5000000,
+      "sourceUrl": "https://railway.com/careers/growth-marketer",
+      "quote": "With over 5M developers on platform already, we have the opportunity to build a new kind of cloud provider that changes the industry for the better."
+    },
+    {
+      "label": "public Railway services",
+      "labelKo": "공개 Railway 서비스",
+      "display": "5,000,000+",
+      "value": 5000000,
+      "sourceUrl": "https://railway.com/enterprise",
+      "quote": "5,000,000+ Public Railway services"
+    },
+    {
+      "label": "of the F500",
+      "labelKo": "포춘 500 기업 비중",
+      "display": "31%",
+      "value": 31,
+      "sourceUrl": "https://railway.com/customers",
+      "quote": "Loved by developers at 31% of the F500"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "monthly deployments",
+    "registeredUsersKo": "월간 배포 수",
+    "perkOpensEn": "developers on platform",
+    "perkOpensKo": "플랫폼 개발자",
+    "livePerksEn": "public Railway services",
+    "livePerksKo": "공개 Railway 서비스",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

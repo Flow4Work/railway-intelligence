@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-28",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/railway-com",
+  "crosscheck": "https://www.similarweb.com/website/railway.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 10320285,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 7540000,
+      "mom": -26.94
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      65.2
+    ],
+    [
+      "Search",
+      "검색",
+      13.3
+    ],
+    [
+      "Referrals",
+      "추천 방문",
+      9.1
+    ],
+    [
+      "Social",
+      "소셜",
+      5.1
+    ],
+    [
+      "Email",
+      "이메일",
+      4.2
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      2.5
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0.5
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0.1
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      22.5
+    ],
+    [
+      "India",
+      "인도",
+      8.6
+    ],
+    [
+      "Brazil",
+      "브라질",
+      6.6
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      4.4
+    ],
+    [
+      "France",
+      "프랑스",
+      2.7
+    ],
+    [
+      "Others",
+      "기타",
+      55.2
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 358,
+    "pagesPerVisit": 7.34,
+    "bounceRate": 35.2
+  },
+  "funnelSource": "https://railway.com/careers/growth-marketer",
+  "terms": "https://railway.com/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/railway.com/overview/"
+  },
+  "targets": {
+    "visits": 10000000,
+    "bounceRate": 32,
+    "referralAI": 4
+  },
+  "baselineVisits": 7540000
+}

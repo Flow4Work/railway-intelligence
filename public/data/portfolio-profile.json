@@ -1,0 +1,21 @@
+{
+  "brand": "Railway",
+  "domain": "railway.com",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Senior Growth Marketer",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-27T16:15:24.472Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

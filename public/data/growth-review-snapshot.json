@@ -1,0 +1,610 @@
+{
+  "checkedAt": "2026-12-28",
+  "ratings": [
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1.9,
+      "reviewCount": 126,
+      "url": "https://www.trustpilot.com/review/railway.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 99,
+      "url": "https://www.g2.com/products/railway/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 3,
+        "2": 1,
+        "3": 3,
+        "4": 22,
+        "5": 70
+      }
+    },
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Product Hunt",
+      "rating": 5,
+      "reviewCount": 120,
+      "url": "https://www.producthunt.com/products/railway-2/reviews",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "TrustReviews.io",
+      "rating": 2.5,
+      "reviewCount": 116,
+      "url": "https://trustreviews.io/business/railway-com",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-6b2a922f",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b2a922fda4a28dd8b75077d",
+      "rating": 5,
+      "titleI18n": [
+        "Realy happy to use the support fully…",
+        "자동화된 지원이 정말 마음에 들어요"
+      ],
+      "summary": [
+        "Short positive review: the fully automated support flow solved the reported issue.",
+        "지원 절차가 완전 자동화되어 문제가 해결됐다며 만족감을 표현한 짧은 긍정 후기."
+      ]
+    },
+    {
+      "id": "tp-6ac96f2b",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ac96f2bcee09fd8400656b5",
+      "rating": 5,
+      "titleI18n": [
+        "Love railway, super easy to use",
+        "레일웨이 좋아요, 정말 쓰기 쉬워요"
+      ],
+      "summary": [
+        "A two-year Hobby plan user running Discord bots and Minecraft servers reports no issues, always-on servers and good value.",
+        "2년째 Hobby 플랜으로 디스코드 봇과 마인크래프트 서버를 운영 중이며, 장애 없이 쉽게 배포되고 가성비가 좋다고 평가."
+      ]
+    },
+    {
+      "id": "tp-6aba7631",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aba76313341dcf0a2e08a32",
+      "rating": 4,
+      "titleI18n": [
+        "Minor hiccups, excellent service",
+        "사소한 문제 말고는 훌륭한 서비스"
+      ],
+      "summary": [
+        "A company user reports 100% uptime for a year with only two minor deployment outages fixed within an hour, but finds Docker/Linux runtime specs unclear and the move to IaC annoying.",
+        "1년간 업타임 100%였고 두 번의 소규모 배포 장애도 1시간 안에 해결됐다고 평가. 다만 Docker·Linux 런타임 스펙 안내가 부족하고 IaC 전환이 아쉽다고 언급."
+      ]
+    },
+    {
+      "id": "tp-6a911433",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6a9114337ed1764d914f0e64",
+      "rating": 5,
+      "titleI18n": [
+        "Very easy to use",
+        "매우 사용하기 쉬움"
+      ],
+      "summary": [
+        "Short positive review praising simple deployment and a very good user experience.",
+        "배포가 간단하고 사용자 경험이 매우 좋다는 짧은 긍정 후기."
+      ]
+    },
+    {
+      "id": "tp-6acd58dd",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6acd58dd7bafc0d64761adbb",
+      "rating": 2,
+      "titleI18n": [
+        "So so. Not sure i'd recommend",
+        "그저 그럼, 추천할지 모르겠음"
+      ],
+      "summary": [
+        "Reviewer cites repeated GitHub deployment problems, very difficult support and high cost.",
+        "GitHub 배포 문제가 반복되고 지원이 어렵고 가격도 비싸다고 지적."
+      ]
+    },
+    {
+      "id": "tp-6ac68cd5",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ac68cd5ac9d7ed1181b67cf",
+      "rating": 2,
+      "titleI18n": [
+        "Banned for an accidental chargeback",
+        "실수로 한 지불 거절로 계정 정지"
+      ],
+      "summary": [
+        "Account was banned after a family member disputed the charge by mistake, and the reviewer found the appeal process unreasonable.",
+        "배우자가 실수로 지불 거절(chargeback)을 한 뒤 계정이 정지됐고 이의신청 절차가 불합리하다고 평가."
+      ]
+    },
+    {
+      "id": "tp-6a464539",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a464539789a3ed157c4b53a",
+      "rating": 2,
+      "titleI18n": [
+        "Great service but major outages",
+        "서비스는 좋지만 큰 장애가 잦음"
+      ],
+      "summary": [
+        "Satisfied with the service but reports at least one major outage every month.",
+        "서비스 자체는 좋지만 매달 대규모 장애가 최소 한 번씩 있다고 지적."
+      ]
+    },
+    {
+      "id": "tp-6b277e8d",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b277e8ddd81691d2de3af78",
+      "rating": 1,
+      "titleI18n": [
+        "Cancelamento e cobrança contestada / Cancellation and disputed billing",
+        "해지 및 청구 이의"
+      ],
+      "summary": [
+        "Portuguese-language review: asked to cancel the Hobby plan and stop usage charges; support refunded US$5 but the plan stayed active and billing notices kept coming.",
+        "포르투갈어 후기. Hobby 플랜 즉시 해지와 사용료 중단을 요청했고 5달러는 환불됐지만 플랜은 활성 상태로 남아 청구가 이어졌다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6b11d6ac",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b11d6ac750e5b28f9afb75c",
+      "rating": 1,
+      "titleI18n": [
+        "**Railway charged me $84.56 for a practically inactive application and refused a refund**",
+        "거의 안 쓰는 앱에 84.56달러를 청구하고 환불 거부"
+      ],
+      "summary": [
+        "A barely used POS app was billed $84.56 including $69.76 of network charges (about 1,395 GB outbound) and Railway refused a refund.",
+        "거의 사용되지 않던 POS 앱에 84.56달러(네트워크 요금 69.76달러, 약 1,395GB)가 청구됐고 환불을 거부당했다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6af86dee",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6af86dee9154c9527d6b927c",
+      "rating": 1,
+      "titleI18n": [
+        "Disappointing Billing Practices and Poor Customer Support",
+        "청구 관행과 고객지원에 실망"
+      ],
+      "summary": [
+        "Charged $13.13 after cancelling before renewal; support refused a refund saying the subscription was active.",
+        "갱신 전에 해지했는데도 13.13달러가 청구됐고 구독이 활성이었다며 환불을 거부당했다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ae49b74",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae49b74e99d3c4e5bb6185d",
+      "rating": 1,
+      "titleI18n": [
+        "Very bad and pathetic experience",
+        "최악의 경험"
+      ],
+      "summary": [
+        "Claims Railway charged extra beyond the subscribed plan without notice and gave no refund.",
+        "구독 플랜 외 추가 요금을 예고 없이 청구하고 환불도 하지 않는다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6a720b8c",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a720b8c36a2df5afdeddd00",
+      "rating": 1,
+      "titleI18n": [
+        "they charged when I had cancelled",
+        "해지했는데도 청구함"
+      ],
+      "summary": [
+        "Charged about $150 over several months after cancelling a one-month trial; says the cancellation was not logged and invoice emails were buried under promotions.",
+        "한 달만 써보고 해지했는데 몇 달간 약 150달러가 청구됐다며 해지가 기록되지 않았고 청구 메일이 홍보 메일에 묻혔다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6a54db0c",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a54db0c0bc12d9839cd2fd9",
+      "rating": 1,
+      "titleI18n": [
+        "Had a valid referral code but didn't work",
+        "유효한 추천 코드가 작동하지 않음"
+      ],
+      "summary": [
+        "A valid referral code did not work and the reviewer could not find a way to reach support.",
+        "유효한 추천 코드가 작동하지 않았고 지원에 연락할 방법도 찾지 못했다고 지적."
+      ]
+    },
+    {
+      "id": "tp-6ad4e991",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ad4e991afdaa65d7c6115d9",
+      "rating": 1,
+      "titleI18n": [
+        "Unexpected AI Agent usage and disappointing support",
+        "예상치 못한 AI 에이전트 사용량과 실망스러운 지원"
+      ],
+      "summary": [
+        "Found $3.51 of the included $5 usage consumed by Railway Agent for automatic diagnosis of failed deploys without the user starting a session.",
+        "사용자가 시작하지 않은 실패 배포 자동 진단에 Railway Agent가 포함 사용량 5달러 중 3.51달러를 소진했다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ae5fc21",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae5fc21e37f9b533e17e969",
+      "rating": 1,
+      "titleI18n": [
+        "Platform hacked - user data & Secrets leaked",
+        "플랫폼 해킹, 사용자 데이터와 시크릿 유출"
+      ],
+      "summary": [
+        "Says secrets were leaked in the security incident and third parties used their OpenAI and Anthropic keys for over 12 hours, costing more than $1,000.",
+        "보안 사고로 시크릿이 유출돼 외부인이 12시간 넘게 OpenAI·Anthropic 키를 사용했고 1,000달러 이상 피해를 봤다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ae5d070",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae5d070e7350d798d02494a",
+      "rating": 1,
+      "titleI18n": [
+        "Railway Review: Terrible Service and Severe Security Risks - Stay Away!",
+        "형편없는 서비스와 심각한 보안 위험, 접근하지 말 것"
+      ],
+      "summary": [
+        "Title-led warning about terrible service and severe security risks.",
+        "형편없는 서비스와 심각한 보안 위험을 경고하는 제목 중심의 1점 후기."
+      ]
+    },
+    {
+      "id": "tp-6ae2de4a",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae2de4ae529660c6623e9dd",
+      "rating": 1,
+      "titleI18n": [
+        "Unacceptable !!",
+        "받아들일 수 없음"
+      ],
+      "summary": [
+        "A year-long customer says the incident that leaked customers' secrets was unacceptable and their team moved off Railway.",
+        "1년 넘게 쓰던 고객이 고객 시크릿이 유출된 사고는 받아들일 수 없다며 팀이 다른 플랫폼으로 옮겼다고 밝힘."
+      ]
+    },
+    {
+      "id": "tp-6ae28389",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae28389ebe71e2cdd2dbdb7",
+      "rating": 1,
+      "titleI18n": [
+        "Paused deploys right after leaking customer secrets",
+        "고객 시크릿 유출 직후 배포 중단"
+      ],
+      "summary": [
+        "Deploys were frozen right after the secrets advisory so rotated API keys could not be pushed; staging was down for hours and support exists only on a public forum.",
+        "시크릿 유출 안내 직후 배포가 중단돼 교체한 API 키를 반영할 수 없었고, 스테이징이 수시간 멈췄으며 지원은 공개 포럼뿐이라고 지적."
+      ]
+    },
+    {
+      "id": "tp-6ae2508c",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae2508ce0ff319bdaf56bb0",
+      "rating": 1,
+      "titleI18n": [
+        "Downtime, data leak and all they do is bill you",
+        "장애와 데이터 유출, 그런데 청구만 한다"
+      ],
+      "summary": [
+        "Platform went down and up for more than a week during the incident yet Railway still sent payment-past-due notices.",
+        "사고 기간 일주일 넘게 정상 작동과 장애가 반복됐는데도 연체 안내를 받았다고 비판."
+      ]
+    },
+    {
+      "id": "tp-6ae23cca",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae23ccaa0c9591e3583595c",
+      "rating": 1,
+      "titleI18n": [
+        "Im a pro customer",
+        "Pro 고객입니다"
+      ],
+      "summary": [
+        "A Pro customer cites constant deployment and security issues and says they are thinking of leaving.",
+        "Pro 고객이 배포·보안 문제가 끊이지 않아 이전을 고려 중이라고 밝힘."
+      ]
+    },
+    {
+      "id": "tp-6ae0a95c",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae0a95c8912de143544ca78",
+      "rating": 1,
+      "titleI18n": [
+        "Not a solution for true business",
+        "실제 비즈니스에는 부적합"
+      ],
+      "summary": [
+        "Criticises slow support and the breach at a platform with 5M+ users, noting OAuth tokens and keys were exposed.",
+        "지원이 늦고 500만 사용자 규모 플랫폼이 해킹돼 OAuth 토큰과 키가 노출됐다며 비판."
+      ]
+    },
+    {
+      "id": "tp-6adcb39a",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6adcb39a46637594d1640dd4",
+      "rating": 1,
+      "titleI18n": [
+        "Railway got breached, then locked us out of fixing it",
+        "침해당한 뒤 복구마저 막았다"
+      ],
+      "summary": [
+        "After telling users to rotate all secrets immediately, the platform froze every deploy, which is the only way a new secret reaches an app on Railway.",
+        "모든 시크릿을 즉시 교체하라고 안내하면서 동시에 새 시크릿을 반영할 유일한 수단인 배포를 전면 중단시켰다고 비판."
+      ]
+    },
+    {
+      "id": "tp-6adb7385",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6adb73854d1fe04b4f348154",
+      "rating": 1,
+      "titleI18n": [
+        "Railway frequently goes off the tracks",
+        "레일웨이는 자주 탈선한다"
+      ],
+      "summary": [
+        "Migrated in for better uptime but reports constant downtime, and says variables meant to be encrypted at rest (Claude, OpenRouter, Gemini, OpenAI keys) were stolen.",
+        "안정성을 보고 옮겨왔는데 장애가 잦고, 암호화 저장돼야 할 변수(Claude·OpenRouter·Gemini·OpenAI 키)가 탈취됐다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ad9e552",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ad9e55242b7eae6befd3add",
+      "rating": 1,
+      "titleI18n": [
+        "Railway credential breach - game over",
+        "레일웨이 자격증명 유출, 끝장"
+      ],
+      "summary": [
+        "After revoking credentials they could not deploy replacements because deploys were paused; argues emergency credential updates should not require a rebuild.",
+        "자격증명을 폐기했지만 배포 중단 때문에 새 값을 반영할 수 없었다며 비상 갱신이 재빌드를 요구해선 안 된다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ae7dc8a",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ae7dc8abf18fea99b42dc00",
+      "rating": 1,
+      "titleI18n": [
+        "99.99% uptime advertised, no remedy when it isn't met",
+        "99.99% 업타임을 광고하지만 미달 시 보상 없음"
+      ],
+      "summary": [
+        "A Pro customer says the first support request went unanswered for nine days, and Railway confirmed in writing that Pro customers get no credit when the uptime target is missed.",
+        "Pro 고객이 첫 지원 요청에 9일 만에 답을 받았고, 업타임 목표 미달 시 Pro 고객에게 크레딧이 없다는 점을 레일웨이가 서면으로 확인했다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ae78a4b",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae78a4b17d22dd52187efe0",
+      "rating": 1,
+      "titleI18n": [
+        "Very bad customer service and unreliable hosting",
+        "형편없는 고객지원과 불안정한 호스팅"
+      ],
+      "summary": [
+        "Says infrastructure was unreliable, the security incident caused a full-day outage and leaked keys, deploys were blocked, and billing continued without refund.",
+        "인프라가 불안정했고 보안 사고로 하루 종일 장애와 키 유출이 있었다며, 배포가 막힌 채 청구만 이어지고 환불도 없었다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ade6e2a",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ade6e2a227a5ae5c7c64a97",
+      "rating": 1,
+      "titleI18n": [
+        "We were using the platform because of its convenience",
+        "편리해서 쓰고 있었지만"
+      ],
+      "summary": [
+        "Accepted weak pricing for deployment speed, but says deploys fail 2-3 times a week, the latest outage lasted 24 hours and the breach may have exposed API keys.",
+        "배포 속도 때문에 비싼 가격을 감수했지만 주 2~3회 배포가 실패하고 최근 장애는 24시간 이어졌으며 유출 위험까지 생겼다고 평가."
+      ]
+    },
+    {
+      "id": "tp-6ada72d6",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ada72d6e1f5b972ac76c31a",
+      "rating": 1,
+      "titleI18n": [
+        "Disappointment",
+        "실망"
+      ],
+      "summary": [
+        "Was impressed at first but three days unable to deploy, feeling treated as a second-class customer with no discount or compensation.",
+        "처음엔 인상적이었으나 사흘간 배포를 못 했고 할인이나 보상도 없이 2등 고객 취급을 받는 기분이라며 이전을 예고."
+      ]
+    },
+    {
+      "id": "tp-6ad90762",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ad907624368c017d0b6599c",
+      "rating": 1,
+      "titleI18n": [
+        "This the BS!!!",
+        "어처구니없다"
+      ],
+      "summary": [
+        "Short angry review: the entire service was down for more than 10 hours.",
+        "서비스 전체가 10시간 넘게 멈췄다는 짧은 불만 후기."
+      ]
+    },
+    {
+      "id": "tp-6ad8c771",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ad8c7716bd563d64c42e100",
+      "rating": 1,
+      "titleI18n": [
+        "Unbelievable - deploys haven't been possible for a day now.",
+        "어이없네요, 하루째 배포 불가"
+      ],
+      "summary": [
+        "Dashboard and API unavailable with builds paused and the support page unreachable; also notes deploys that normally take 1.5 minutes have taken up to 15.",
+        "대시보드와 API가 불통이고 빌드가 중단됐으며 지원 페이지도 열리지 않는다고 지적. 평소 1.5분 걸리던 배포가 15분까지 걸린 적도 있다고 언급."
+      ]
+    },
+    {
+      "id": "tp-6ad13ede",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6ad13edec92b079b236a82fb",
+      "rating": 1,
+      "titleI18n": [
+        "They Crashed our app and deleted our data",
+        "앱을 망가뜨리고 데이터를 삭제함"
+      ],
+      "summary": [
+        "Says an automated copyright check shut the platform and their data was later gone; they lost clients and got unhelpful support.",
+        "자동 저작권 검사로 플랫폼이 폐쇄돼 데이터가 사라졌고 고객을 잃었으며 지원도 무용했다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6a5ba5c9",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a5ba5c9851d808d56122bd9",
+      "rating": 1,
+      "titleI18n": [
+        "Neat but not ready",
+        "깔끔하지만 아직 부족"
+      ],
+      "summary": [
+        "Praises the customer experience but says outages happen every few weeks and support is absent or tells users nothing is wrong.",
+        "고객 경험은 좋지만 몇 주마다 장애가 있고 지원은 부재하거나 문제없다고만 한다고 평가."
+      ]
+    },
+    {
+      "id": "tp-6b265e2b",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b265e2bd83424d4b193bf2b",
+      "rating": 1,
+      "titleI18n": [
+        "I'm moving away from railway after years of use",
+        "몇 년 쓰다 레일웨이를 떠납니다"
+      ],
+      "summary": [
+        "Long-time user leaving because reliability has become horrendous.",
+        "오랫동안 쓰던 사용자가 안정성이 형편없어졌다며 떠난다는 짧은 후기."
+      ]
+    },
+    {
+      "id": "tp-6abe5bad",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6abe5bad7b11186044107b43",
+      "rating": 1,
+      "titleI18n": [
+        "Railway restricted my workspace",
+        "워크스페이스가 제한됨"
+      ],
+      "summary": [
+        "Workspace restricted and appeal denied; support said it would not reactivate services or provide a database dump or read-only volume access.",
+        "워크스페이스가 제한되고 이의신청이 기각됐으며 서비스 재활성화나 DB 덤프, 읽기 전용 볼륨 접근도 제공되지 않았다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6a92a0cc",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a92a0cca8648e6f99066e58",
+      "rating": 1,
+      "titleI18n": [
+        "Our workspace access was disabled",
+        "워크스페이스 접근이 비활성화됨"
+      ],
+      "summary": [
+        "Workspace disabled, cutting off production services and data; requests for read-only access or export went unanswered.",
+        "워크스페이스가 비활성화돼 프로덕션 서비스와 데이터에 접근할 수 없게 됐고 읽기 전용 접근·내보내기 요청에도 답이 없었다고 밝힘."
+      ]
+    },
+    {
+      "id": "tp-6a929ecc",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a929ecc3a37780205176fff",
+      "rating": 1,
+      "titleI18n": [
+        "Workspace disabled with no meaningful data export path",
+        "워크스페이스 비활성화, 데이터 내보내기 경로 없음"
+      ],
+      "summary": [
+        "An Australian ecommerce workspace was abruptly disabled; the appeal denial arrived minutes after an automated acknowledgement and did not answer their questions.",
+        "호주 이커머스 워크스페이스가 갑자기 비활성화됐고, 자동 접수 몇 분 만에 이의신청이 기각되며 질문에 답하지 않았다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6a7c3b0c",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a7c3b0c84cbe3d5d0326061",
+      "rating": 1,
+      "titleI18n": [
+        "My workspace got disabled for unknown reasons",
+        "이유 없이 워크스페이스가 비활성화됨"
+      ],
+      "summary": [
+        "Workspace disabled for a ToS violation the company would not disclose, with support only available through public forums and no email.",
+        "약관 위반으로 워크스페이스가 비활성화됐지만 사유를 알려주지 않았고 지원은 공개 포럼뿐이며 이메일도 없다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6a671492",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a671492dba81bf14b99a9e6",
+      "rating": 1,
+      "titleI18n": [
+        "Account disabled from one day to next without warning",
+        "예고 없이 하루아침에 계정 비활성화"
+      ],
+      "summary": [
+        "After more than a year the account was closed for 'suspected phishing'; they lost access to their own and client projects with no final backup.",
+        "1년 넘게 쓰던 계정이 '피싱 의심'으로 폐쇄됐고 자신과 고객 프로젝트가 오프라인이 되며 최종 백업도 못 했다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6ad0da36",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ad0da367e67733e8d70b218",
+      "rating": 1,
+      "titleI18n": [
+        "Dont use Railway....",
+        "레일웨이 쓰지 마세요"
+      ],
+      "summary": [
+        "Account banned overnight for a ToS violation with no notice and the appeal answer was a generic reply.",
+        "약관 위반으로 예고 없이 계정이 정지됐고 이의신청 답변도 형식적이었다고 주장."
+      ]
+    },
+    {
+      "id": "tp-6aed556d",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aed556db8098fe884fa98b7",
+      "rating": 1,
+      "titleI18n": [
+        "they are scammers",
+        "사기꾼들"
+      ],
+      "summary": [
+        "A new account was banned about a minute after connecting a GitHub account, right after paying for the $5 Hobby plan, so no project was ever deployed.",
+        "5달러 Hobby 플랜을 결제하고 GitHub 계정을 연결한 지 1분 만에 새 계정이 정지돼 프로젝트를 한 번도 배포하지 못했다고 주장."
+      ]
+    }
+  ]
+}

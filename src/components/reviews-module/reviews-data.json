@@ -1,0 +1,1989 @@
+{
+  "reviews": [
+    {
+      "id": "tp-6b2a922f",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Realy happy to use the support fully…",
+      "titleI18n": [
+        "Realy happy to use the support fully…",
+        "자동화된 지원이 정말 마음에 들어요"
+      ],
+      "summary": [
+        "Short positive review: the fully automated support flow solved the reported issue.",
+        "지원 절차가 완전 자동화되어 문제가 해결됐다며 만족감을 표현한 짧은 긍정 후기."
+      ],
+      "text": "Short positive review: the fully automated support flow solved the reported issue.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b2a922fda4a28dd8b75077d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a922fda4a28dd8b75077d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ac96f2b",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-10-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Love railway, super easy to use",
+      "titleI18n": [
+        "Love railway, super easy to use",
+        "레일웨이 좋아요, 정말 쓰기 쉬워요"
+      ],
+      "summary": [
+        "A two-year Hobby plan user running Discord bots and Minecraft servers reports no issues, always-on servers and good value.",
+        "2년째 Hobby 플랜으로 디스코드 봇과 마인크래프트 서버를 운영 중이며, 장애 없이 쉽게 배포되고 가성비가 좋다고 평가."
+      ],
+      "text": "A two-year Hobby plan user running Discord bots and Minecraft servers reports no issues, always-on servers and good value.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ac96f2bcee09fd8400656b5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac96f2bcee09fd8400656b5",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aba7631",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Minor hiccups, excellent service",
+      "titleI18n": [
+        "Minor hiccups, excellent service",
+        "사소한 문제 말고는 훌륭한 서비스"
+      ],
+      "summary": [
+        "A company user reports 100% uptime for a year with only two minor deployment outages fixed within an hour, but finds Docker/Linux runtime specs unclear and the move to IaC annoying.",
+        "1년간 업타임 100%였고 두 번의 소규모 배포 장애도 1시간 안에 해결됐다고 평가. 다만 Docker·Linux 런타임 스펙 안내가 부족하고 IaC 전환이 아쉽다고 언급."
+      ],
+      "text": "A company user reports 100% uptime for a year with only two minor deployment outages fixed within an hour, but finds Docker/Linux runtime specs unclear and the move to IaC annoying.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aba76313341dcf0a2e08a32",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aba76313341dcf0a2e08a32",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a911433",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-08-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very easy to use",
+      "titleI18n": [
+        "Very easy to use",
+        "매우 사용하기 쉬움"
+      ],
+      "summary": [
+        "Short positive review praising simple deployment and a very good user experience.",
+        "배포가 간단하고 사용자 경험이 매우 좋다는 짧은 긍정 후기."
+      ],
+      "text": "Short positive review praising simple deployment and a very good user experience.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6a9114337ed1764d914f0e64",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a9114337ed1764d914f0e64",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6acd58dd",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-10-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "So so. Not sure i'd recommend",
+      "titleI18n": [
+        "So so. Not sure i'd recommend",
+        "그저 그럼, 추천할지 모르겠음"
+      ],
+      "summary": [
+        "Reviewer cites repeated GitHub deployment problems, very difficult support and high cost.",
+        "GitHub 배포 문제가 반복되고 지원이 어렵고 가격도 비싸다고 지적."
+      ],
+      "text": "Reviewer cites repeated GitHub deployment problems, very difficult support and high cost.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6acd58dd7bafc0d64761adbb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acd58dd7bafc0d64761adbb",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ac68cd5",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-10-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Banned for an accidental chargeback",
+      "titleI18n": [
+        "Banned for an accidental chargeback",
+        "실수로 한 지불 거절로 계정 정지"
+      ],
+      "summary": [
+        "Account was banned after a family member disputed the charge by mistake, and the reviewer found the appeal process unreasonable.",
+        "배우자가 실수로 지불 거절(chargeback)을 한 뒤 계정이 정지됐고 이의신청 절차가 불합리하다고 평가."
+      ],
+      "text": "Account was banned after a family member disputed the charge by mistake, and the reviewer found the appeal process unreasonable.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ac68cd5ac9d7ed1181b67cf",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac68cd5ac9d7ed1181b67cf",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a464539",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-07-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great service but major outages",
+      "titleI18n": [
+        "Great service but major outages",
+        "서비스는 좋지만 큰 장애가 잦음"
+      ],
+      "summary": [
+        "Satisfied with the service but reports at least one major outage every month.",
+        "서비스 자체는 좋지만 매달 대규모 장애가 최소 한 번씩 있다고 지적."
+      ],
+      "text": "Satisfied with the service but reports at least one major outage every month.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a464539789a3ed157c4b53a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a464539789a3ed157c4b53a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b277e8d",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cancelamento e cobrança contestada / Cancellation and disputed billing",
+      "titleI18n": [
+        "Cancelamento e cobrança contestada / Cancellation and disputed billing",
+        "해지 및 청구 이의"
+      ],
+      "summary": [
+        "Portuguese-language review: asked to cancel the Hobby plan and stop usage charges; support refunded US$5 but the plan stayed active and billing notices kept coming.",
+        "포르투갈어 후기. Hobby 플랜 즉시 해지와 사용료 중단을 요청했고 5달러는 환불됐지만 플랜은 활성 상태로 남아 청구가 이어졌다고 주장."
+      ],
+      "text": "Portuguese-language review: asked to cancel the Hobby plan and stop usage charges; support refunded US$5 but the plan stayed active and billing notices kept coming.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b277e8ddd81691d2de3af78",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b277e8ddd81691d2de3af78",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b11d6ac",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "**Railway charged me $84.56 for a practically inactive application and refused a refund**",
+      "titleI18n": [
+        "**Railway charged me $84.56 for a practically inactive application and refused a refund**",
+        "거의 안 쓰는 앱에 84.56달러를 청구하고 환불 거부"
+      ],
+      "summary": [
+        "A barely used POS app was billed $84.56 including $69.76 of network charges (about 1,395 GB outbound) and Railway refused a refund.",
+        "거의 사용되지 않던 POS 앱에 84.56달러(네트워크 요금 69.76달러, 약 1,395GB)가 청구됐고 환불을 거부당했다고 주장."
+      ],
+      "text": "A barely used POS app was billed $84.56 including $69.76 of network charges (about 1,395 GB outbound) and Railway refused a refund.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b11d6ac750e5b28f9afb75c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b11d6ac750e5b28f9afb75c",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6af86dee",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disappointing Billing Practices and Poor Customer Support",
+      "titleI18n": [
+        "Disappointing Billing Practices and Poor Customer Support",
+        "청구 관행과 고객지원에 실망"
+      ],
+      "summary": [
+        "Charged $13.13 after cancelling before renewal; support refused a refund saying the subscription was active.",
+        "갱신 전에 해지했는데도 13.13달러가 청구됐고 구독이 활성이었다며 환불을 거부당했다고 주장."
+      ],
+      "text": "Charged $13.13 after cancelling before renewal; support refused a refund saying the subscription was active.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6af86dee9154c9527d6b927c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af86dee9154c9527d6b927c",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae49b74",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very bad and pathetic experience",
+      "titleI18n": [
+        "Very bad and pathetic experience",
+        "최악의 경험"
+      ],
+      "summary": [
+        "Claims Railway charged extra beyond the subscribed plan without notice and gave no refund.",
+        "구독 플랜 외 추가 요금을 예고 없이 청구하고 환불도 하지 않는다고 주장."
+      ],
+      "text": "Claims Railway charged extra beyond the subscribed plan without notice and gave no refund.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae49b74e99d3c4e5bb6185d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae49b74e99d3c4e5bb6185d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a720b8c",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "they charged when I had cancelled",
+      "titleI18n": [
+        "they charged when I had cancelled",
+        "해지했는데도 청구함"
+      ],
+      "summary": [
+        "Charged about $150 over several months after cancelling a one-month trial; says the cancellation was not logged and invoice emails were buried under promotions.",
+        "한 달만 써보고 해지했는데 몇 달간 약 150달러가 청구됐다며 해지가 기록되지 않았고 청구 메일이 홍보 메일에 묻혔다고 주장."
+      ],
+      "text": "Charged about $150 over several months after cancelling a one-month trial; says the cancellation was not logged and invoice emails were buried under promotions.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a720b8c36a2df5afdeddd00",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a720b8c36a2df5afdeddd00",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a54db0c",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Had a valid referral code but didn't work",
+      "titleI18n": [
+        "Had a valid referral code but didn't work",
+        "유효한 추천 코드가 작동하지 않음"
+      ],
+      "summary": [
+        "A valid referral code did not work and the reviewer could not find a way to reach support.",
+        "유효한 추천 코드가 작동하지 않았고 지원에 연락할 방법도 찾지 못했다고 지적."
+      ],
+      "text": "A valid referral code did not work and the reviewer could not find a way to reach support.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a54db0c0bc12d9839cd2fd9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a54db0c0bc12d9839cd2fd9",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad4e991",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unexpected AI Agent usage and disappointing support",
+      "titleI18n": [
+        "Unexpected AI Agent usage and disappointing support",
+        "예상치 못한 AI 에이전트 사용량과 실망스러운 지원"
+      ],
+      "summary": [
+        "Found $3.51 of the included $5 usage consumed by Railway Agent for automatic diagnosis of failed deploys without the user starting a session.",
+        "사용자가 시작하지 않은 실패 배포 자동 진단에 Railway Agent가 포함 사용량 5달러 중 3.51달러를 소진했다고 주장."
+      ],
+      "text": "Found $3.51 of the included $5 usage consumed by Railway Agent for automatic diagnosis of failed deploys without the user starting a session.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ad4e991afdaa65d7c6115d9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad4e991afdaa65d7c6115d9",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae5fc21",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Platform hacked - user data & Secrets leaked",
+      "titleI18n": [
+        "Platform hacked - user data & Secrets leaked",
+        "플랫폼 해킹, 사용자 데이터와 시크릿 유출"
+      ],
+      "summary": [
+        "Says secrets were leaked in the security incident and third parties used their OpenAI and Anthropic keys for over 12 hours, costing more than $1,000.",
+        "보안 사고로 시크릿이 유출돼 외부인이 12시간 넘게 OpenAI·Anthropic 키를 사용했고 1,000달러 이상 피해를 봤다고 주장."
+      ],
+      "text": "Says secrets were leaked in the security incident and third parties used their OpenAI and Anthropic keys for over 12 hours, costing more than $1,000.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae5fc21e37f9b533e17e969",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae5fc21e37f9b533e17e969",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae5d070",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Railway Review: Terrible Service and Severe Security Risks - Stay Away!",
+      "titleI18n": [
+        "Railway Review: Terrible Service and Severe Security Risks - Stay Away!",
+        "형편없는 서비스와 심각한 보안 위험, 접근하지 말 것"
+      ],
+      "summary": [
+        "Title-led warning about terrible service and severe security risks.",
+        "형편없는 서비스와 심각한 보안 위험을 경고하는 제목 중심의 1점 후기."
+      ],
+      "text": "Title-led warning about terrible service and severe security risks.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae5d070e7350d798d02494a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae5d070e7350d798d02494a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae2de4a",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unacceptable !!",
+      "titleI18n": [
+        "Unacceptable !!",
+        "받아들일 수 없음"
+      ],
+      "summary": [
+        "A year-long customer says the incident that leaked customers' secrets was unacceptable and their team moved off Railway.",
+        "1년 넘게 쓰던 고객이 고객 시크릿이 유출된 사고는 받아들일 수 없다며 팀이 다른 플랫폼으로 옮겼다고 밝힘."
+      ],
+      "text": "A year-long customer says the incident that leaked customers' secrets was unacceptable and their team moved off Railway.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae2de4ae529660c6623e9dd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae2de4ae529660c6623e9dd",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae28389",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paused deploys right after leaking customer secrets",
+      "titleI18n": [
+        "Paused deploys right after leaking customer secrets",
+        "고객 시크릿 유출 직후 배포 중단"
+      ],
+      "summary": [
+        "Deploys were frozen right after the secrets advisory so rotated API keys could not be pushed; staging was down for hours and support exists only on a public forum.",
+        "시크릿 유출 안내 직후 배포가 중단돼 교체한 API 키를 반영할 수 없었고, 스테이징이 수시간 멈췄으며 지원은 공개 포럼뿐이라고 지적."
+      ],
+      "text": "Deploys were frozen right after the secrets advisory so rotated API keys could not be pushed; staging was down for hours and support exists only on a public forum.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae28389ebe71e2cdd2dbdb7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae28389ebe71e2cdd2dbdb7",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae2508c",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Downtime, data leak and all they do is bill you",
+      "titleI18n": [
+        "Downtime, data leak and all they do is bill you",
+        "장애와 데이터 유출, 그런데 청구만 한다"
+      ],
+      "summary": [
+        "Platform went down and up for more than a week during the incident yet Railway still sent payment-past-due notices.",
+        "사고 기간 일주일 넘게 정상 작동과 장애가 반복됐는데도 연체 안내를 받았다고 비판."
+      ],
+      "text": "Platform went down and up for more than a week during the incident yet Railway still sent payment-past-due notices.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae2508ce0ff319bdaf56bb0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae2508ce0ff319bdaf56bb0",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae23cca",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Im a pro customer",
+      "titleI18n": [
+        "Im a pro customer",
+        "Pro 고객입니다"
+      ],
+      "summary": [
+        "A Pro customer cites constant deployment and security issues and says they are thinking of leaving.",
+        "Pro 고객이 배포·보안 문제가 끊이지 않아 이전을 고려 중이라고 밝힘."
+      ],
+      "text": "A Pro customer cites constant deployment and security issues and says they are thinking of leaving.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae23ccaa0c9591e3583595c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae23ccaa0c9591e3583595c",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae0a95c",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Not a solution for true business",
+      "titleI18n": [
+        "Not a solution for true business",
+        "실제 비즈니스에는 부적합"
+      ],
+      "summary": [
+        "Criticises slow support and the breach at a platform with 5M+ users, noting OAuth tokens and keys were exposed.",
+        "지원이 늦고 500만 사용자 규모 플랫폼이 해킹돼 OAuth 토큰과 키가 노출됐다며 비판."
+      ],
+      "text": "Criticises slow support and the breach at a platform with 5M+ users, noting OAuth tokens and keys were exposed.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ae0a95c8912de143544ca78",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae0a95c8912de143544ca78",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6adcb39a",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Railway got breached, then locked us out of fixing it",
+      "titleI18n": [
+        "Railway got breached, then locked us out of fixing it",
+        "침해당한 뒤 복구마저 막았다"
+      ],
+      "summary": [
+        "After telling users to rotate all secrets immediately, the platform froze every deploy, which is the only way a new secret reaches an app on Railway.",
+        "모든 시크릿을 즉시 교체하라고 안내하면서 동시에 새 시크릿을 반영할 유일한 수단인 배포를 전면 중단시켰다고 비판."
+      ],
+      "text": "After telling users to rotate all secrets immediately, the platform froze every deploy, which is the only way a new secret reaches an app on Railway.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6adcb39a46637594d1640dd4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adcb39a46637594d1640dd4",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6adb7385",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Railway frequently goes off the tracks",
+      "titleI18n": [
+        "Railway frequently goes off the tracks",
+        "레일웨이는 자주 탈선한다"
+      ],
+      "summary": [
+        "Migrated in for better uptime but reports constant downtime, and says variables meant to be encrypted at rest (Claude, OpenRouter, Gemini, OpenAI keys) were stolen.",
+        "안정성을 보고 옮겨왔는데 장애가 잦고, 암호화 저장돼야 할 변수(Claude·OpenRouter·Gemini·OpenAI 키)가 탈취됐다고 주장."
+      ],
+      "text": "Migrated in for better uptime but reports constant downtime, and says variables meant to be encrypted at rest (Claude, OpenRouter, Gemini, OpenAI keys) were stolen.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6adb73854d1fe04b4f348154",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adb73854d1fe04b4f348154",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad9e552",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Railway credential breach - game over",
+      "titleI18n": [
+        "Railway credential breach - game over",
+        "레일웨이 자격증명 유출, 끝장"
+      ],
+      "summary": [
+        "After revoking credentials they could not deploy replacements because deploys were paused; argues emergency credential updates should not require a rebuild.",
+        "자격증명을 폐기했지만 배포 중단 때문에 새 값을 반영할 수 없었다며 비상 갱신이 재빌드를 요구해선 안 된다고 주장."
+      ],
+      "text": "After revoking credentials they could not deploy replacements because deploys were paused; argues emergency credential updates should not require a rebuild.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ad9e55242b7eae6befd3add",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad9e55242b7eae6befd3add",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae7dc8a",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "99.99% uptime advertised, no remedy when it isn't met",
+      "titleI18n": [
+        "99.99% uptime advertised, no remedy when it isn't met",
+        "99.99% 업타임을 광고하지만 미달 시 보상 없음"
+      ],
+      "summary": [
+        "A Pro customer says the first support request went unanswered for nine days, and Railway confirmed in writing that Pro customers get no credit when the uptime target is missed.",
+        "Pro 고객이 첫 지원 요청에 9일 만에 답을 받았고, 업타임 목표 미달 시 Pro 고객에게 크레딧이 없다는 점을 레일웨이가 서면으로 확인했다고 주장."
+      ],
+      "text": "A Pro customer says the first support request went unanswered for nine days, and Railway confirmed in writing that Pro customers get no credit when the uptime target is missed.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ae7dc8abf18fea99b42dc00",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae7dc8abf18fea99b42dc00",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae78a4b",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very bad customer service and unreliable hosting",
+      "titleI18n": [
+        "Very bad customer service and unreliable hosting",
+        "형편없는 고객지원과 불안정한 호스팅"
+      ],
+      "summary": [
+        "Says infrastructure was unreliable, the security incident caused a full-day outage and leaked keys, deploys were blocked, and billing continued without refund.",
+        "인프라가 불안정했고 보안 사고로 하루 종일 장애와 키 유출이 있었다며, 배포가 막힌 채 청구만 이어지고 환불도 없었다고 주장."
+      ],
+      "text": "Says infrastructure was unreliable, the security incident caused a full-day outage and leaked keys, deploys were blocked, and billing continued without refund.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae78a4b17d22dd52187efe0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae78a4b17d22dd52187efe0",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ade6e2a",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "We were using the platform because of its convenience",
+      "titleI18n": [
+        "We were using the platform because of its convenience",
+        "편리해서 쓰고 있었지만"
+      ],
+      "summary": [
+        "Accepted weak pricing for deployment speed, but says deploys fail 2-3 times a week, the latest outage lasted 24 hours and the breach may have exposed API keys.",
+        "배포 속도 때문에 비싼 가격을 감수했지만 주 2~3회 배포가 실패하고 최근 장애는 24시간 이어졌으며 유출 위험까지 생겼다고 평가."
+      ],
+      "text": "Accepted weak pricing for deployment speed, but says deploys fail 2-3 times a week, the latest outage lasted 24 hours and the breach may have exposed API keys.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ade6e2a227a5ae5c7c64a97",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ade6e2a227a5ae5c7c64a97",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ada72d6",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disappointment",
+      "titleI18n": [
+        "Disappointment",
+        "실망"
+      ],
+      "summary": [
+        "Was impressed at first but three days unable to deploy, feeling treated as a second-class customer with no discount or compensation.",
+        "처음엔 인상적이었으나 사흘간 배포를 못 했고 할인이나 보상도 없이 2등 고객 취급을 받는 기분이라며 이전을 예고."
+      ],
+      "text": "Was impressed at first but three days unable to deploy, feeling treated as a second-class customer with no discount or compensation.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ada72d6e1f5b972ac76c31a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ada72d6e1f5b972ac76c31a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad90762",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This the BS!!!",
+      "titleI18n": [
+        "This the BS!!!",
+        "어처구니없다"
+      ],
+      "summary": [
+        "Short angry review: the entire service was down for more than 10 hours.",
+        "서비스 전체가 10시간 넘게 멈췄다는 짧은 불만 후기."
+      ],
+      "text": "Short angry review: the entire service was down for more than 10 hours.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ad907624368c017d0b6599c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad907624368c017d0b6599c",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad8c771",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unbelievable - deploys haven't been possible for a day now.",
+      "titleI18n": [
+        "Unbelievable - deploys haven't been possible for a day now.",
+        "어이없네요, 하루째 배포 불가"
+      ],
+      "summary": [
+        "Dashboard and API unavailable with builds paused and the support page unreachable; also notes deploys that normally take 1.5 minutes have taken up to 15.",
+        "대시보드와 API가 불통이고 빌드가 중단됐으며 지원 페이지도 열리지 않는다고 지적. 평소 1.5분 걸리던 배포가 15분까지 걸린 적도 있다고 언급."
+      ],
+      "text": "Dashboard and API unavailable with builds paused and the support page unreachable; also notes deploys that normally take 1.5 minutes have taken up to 15.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ad8c7716bd563d64c42e100",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad8c7716bd563d64c42e100",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad13ede",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They Crashed our app and deleted our data",
+      "titleI18n": [
+        "They Crashed our app and deleted our data",
+        "앱을 망가뜨리고 데이터를 삭제함"
+      ],
+      "summary": [
+        "Says an automated copyright check shut the platform and their data was later gone; they lost clients and got unhelpful support.",
+        "자동 저작권 검사로 플랫폼이 폐쇄돼 데이터가 사라졌고 고객을 잃었으며 지원도 무용했다고 주장."
+      ],
+      "text": "Says an automated copyright check shut the platform and their data was later gone; they lost clients and got unhelpful support.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6ad13edec92b079b236a82fb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad13edec92b079b236a82fb",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a5ba5c9",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Neat but not ready",
+      "titleI18n": [
+        "Neat but not ready",
+        "깔끔하지만 아직 부족"
+      ],
+      "summary": [
+        "Praises the customer experience but says outages happen every few weeks and support is absent or tells users nothing is wrong.",
+        "고객 경험은 좋지만 몇 주마다 장애가 있고 지원은 부재하거나 문제없다고만 한다고 평가."
+      ],
+      "text": "Praises the customer experience but says outages happen every few weeks and support is absent or tells users nothing is wrong.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a5ba5c9851d808d56122bd9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a5ba5c9851d808d56122bd9",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b265e2b",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I'm moving away from railway after years of use",
+      "titleI18n": [
+        "I'm moving away from railway after years of use",
+        "몇 년 쓰다 레일웨이를 떠납니다"
+      ],
+      "summary": [
+        "Long-time user leaving because reliability has become horrendous.",
+        "오랫동안 쓰던 사용자가 안정성이 형편없어졌다며 떠난다는 짧은 후기."
+      ],
+      "text": "Long-time user leaving because reliability has become horrendous.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b265e2bd83424d4b193bf2b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b265e2bd83424d4b193bf2b",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6abe5bad",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Railway restricted my workspace",
+      "titleI18n": [
+        "Railway restricted my workspace",
+        "워크스페이스가 제한됨"
+      ],
+      "summary": [
+        "Workspace restricted and appeal denied; support said it would not reactivate services or provide a database dump or read-only volume access.",
+        "워크스페이스가 제한되고 이의신청이 기각됐으며 서비스 재활성화나 DB 덤프, 읽기 전용 볼륨 접근도 제공되지 않았다고 주장."
+      ],
+      "text": "Workspace restricted and appeal denied; support said it would not reactivate services or provide a database dump or read-only volume access.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6abe5bad7b11186044107b43",
+      "listingUrl": "https://www.trustpilot.com/reviews/6abe5bad7b11186044107b43",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a92a0cc",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Our workspace access was disabled",
+      "titleI18n": [
+        "Our workspace access was disabled",
+        "워크스페이스 접근이 비활성화됨"
+      ],
+      "summary": [
+        "Workspace disabled, cutting off production services and data; requests for read-only access or export went unanswered.",
+        "워크스페이스가 비활성화돼 프로덕션 서비스와 데이터에 접근할 수 없게 됐고 읽기 전용 접근·내보내기 요청에도 답이 없었다고 밝힘."
+      ],
+      "text": "Workspace disabled, cutting off production services and data; requests for read-only access or export went unanswered.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a92a0cca8648e6f99066e58",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a92a0cca8648e6f99066e58",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a929ecc",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Workspace disabled with no meaningful data export path",
+      "titleI18n": [
+        "Workspace disabled with no meaningful data export path",
+        "워크스페이스 비활성화, 데이터 내보내기 경로 없음"
+      ],
+      "summary": [
+        "An Australian ecommerce workspace was abruptly disabled; the appeal denial arrived minutes after an automated acknowledgement and did not answer their questions.",
+        "호주 이커머스 워크스페이스가 갑자기 비활성화됐고, 자동 접수 몇 분 만에 이의신청이 기각되며 질문에 답하지 않았다고 주장."
+      ],
+      "text": "An Australian ecommerce workspace was abruptly disabled; the appeal denial arrived minutes after an automated acknowledgement and did not answer their questions.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a929ecc3a37780205176fff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a929ecc3a37780205176fff",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a7c3b0c",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My workspace got disabled for unknown reasons",
+      "titleI18n": [
+        "My workspace got disabled for unknown reasons",
+        "이유 없이 워크스페이스가 비활성화됨"
+      ],
+      "summary": [
+        "Workspace disabled for a ToS violation the company would not disclose, with support only available through public forums and no email.",
+        "약관 위반으로 워크스페이스가 비활성화됐지만 사유를 알려주지 않았고 지원은 공개 포럼뿐이며 이메일도 없다고 주장."
+      ],
+      "text": "Workspace disabled for a ToS violation the company would not disclose, with support only available through public forums and no email.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a7c3b0c84cbe3d5d0326061",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a7c3b0c84cbe3d5d0326061",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a671492",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account disabled from one day to next without warning",
+      "titleI18n": [
+        "Account disabled from one day to next without warning",
+        "예고 없이 하루아침에 계정 비활성화"
+      ],
+      "summary": [
+        "After more than a year the account was closed for 'suspected phishing'; they lost access to their own and client projects with no final backup.",
+        "1년 넘게 쓰던 계정이 '피싱 의심'으로 폐쇄됐고 자신과 고객 프로젝트가 오프라인이 되며 최종 백업도 못 했다고 주장."
+      ],
+      "text": "After more than a year the account was closed for 'suspected phishing'; they lost access to their own and client projects with no final backup.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a671492dba81bf14b99a9e6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a671492dba81bf14b99a9e6",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad0da36",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Dont use Railway....",
+      "titleI18n": [
+        "Dont use Railway....",
+        "레일웨이 쓰지 마세요"
+      ],
+      "summary": [
+        "Account banned overnight for a ToS violation with no notice and the appeal answer was a generic reply.",
+        "약관 위반으로 예고 없이 계정이 정지됐고 이의신청 답변도 형식적이었다고 주장."
+      ],
+      "text": "Account banned overnight for a ToS violation with no notice and the appeal answer was a generic reply.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ad0da367e67733e8d70b218",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad0da367e67733e8d70b218",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aed556d",
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "they are scammers",
+      "titleI18n": [
+        "they are scammers",
+        "사기꾼들"
+      ],
+      "summary": [
+        "A new account was banned about a minute after connecting a GitHub account, right after paying for the $5 Hobby plan, so no project was ever deployed.",
+        "5달러 Hobby 플랜을 결제하고 GitHub 계정을 연결한 지 1분 만에 새 계정이 정지돼 프로젝트를 한 번도 배포하지 못했다고 주장."
+      ],
+      "text": "A new account was banned about a minute after connecting a GitHub account, right after paying for the $5 Hobby plan, so no project was ever deployed.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aed556db8098fe884fa98b7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aed556db8098fe884fa98b7",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Trustpilot",
+      "rating": 1.9,
+      "reviewCount": 126,
+      "url": "https://www.trustpilot.com/review/railway.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot page parsed on 2026-12-28: TrustScore 1.9, Stars 2, 126 reviews (119 English reviews, paginated 6 pages). Page categories: Cloud Computing Service, Cloud Storage Service, Software Company."
+    },
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 99,
+      "url": "https://www.g2.com/products/railway/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 3,
+        "2": 1,
+        "3": 3,
+        "4": 22,
+        "5": 70
+      },
+      "notes": "G2 returns 403 to direct fetch from this machine. Figures are from Google-indexed G2 page snapshots dated Oct-Dec 2026 (page says last updated 2026-11-27): 4.4/5, 99 reviews, 72 reviews in the last 12 months, distribution 70/22/3/1/3."
+    },
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "Product Hunt",
+      "rating": 5,
+      "reviewCount": 120,
+      "url": "https://www.producthunt.com/products/railway-2/reviews",
+      "collectedAt": "2026-12-28",
+      "notes": "Product Hunt page is behind a Cloudflare challenge (403). Indexed snippet of the reviews page: \"The community submitted 120 reviews... 5.0 Based on 120 reviews\"."
+    },
+    {
+      "companyId": "railway",
+      "company": "Railway",
+      "platform": "TrustReviews.io",
+      "rating": 2.5,
+      "reviewCount": 116,
+      "url": "https://trustreviews.io/business/railway-com",
+      "collectedAt": "2026-12-28",
+      "notes": "Aggregator page (indexed snippet, page dated 2026-10-29) showing 2.5 average of 116 reviews with Trustpilot-style complaint text reproduced."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-28",
+  "officialSources": [
+    {
+      "url": "https://railway.com/pricing",
+      "type": "official website"
+    },
+    {
+      "url": "https://railway.com/careers/growth-marketer",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-render-6b102a",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Broken invoice system, no support",
+      "titleI18n": [
+        "Broken invoice system, no support",
+        "인보이스 시스템 고장, 지원 없음"
+      ],
+      "summary": [
+        "Says the invoicing system is broken, there is no way to cancel the paid subscription, and support has not replied for days.",
+        "인보이스 시스템이 고장 나 유료 구독을 해지할 방법이 없고 지원도 며칠째 답이 없다고 주장."
+      ],
+      "text": "Says the invoicing system is broken, there is no way to cancel the paid subscription, and support has not replied for days.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b102a83a017271d19bb4094",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b102a83a017271d19bb4094",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-render-6b0033",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Misleading pricing, unexpected plan changes, and terrible customer support",
+      "titleI18n": [
+        "Misleading pricing, unexpected plan changes, and terrible customer support",
+        "오해를 부르는 가격, 예상치 못한 플랜 변경, 형편없는 지원"
+      ],
+      "summary": [
+        "Says compute plans switched to more expensive tiers and produced charges the user never authorized.",
+        "컴퓨트 플랜이 더 비싼 등급으로 바뀌어 승인한 적 없는 요금이 청구됐다고 주장."
+      ],
+      "text": "Says compute plans switched to more expensive tiers and produced charges the user never authorized.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b0033ca877a0dc4306e41f7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0033ca877a0dc4306e41f7",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-render-6aec41",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The customer service is incredibly slow",
+      "titleI18n": [
+        "The customer service is incredibly slow",
+        "고객지원이 믿을 수 없이 느림"
+      ],
+      "summary": [
+        "Complains that support is very slow and that unused services were not refunded.",
+        "지원이 매우 느리고 쓰지 않은 서비스도 환불되지 않았다고 불만."
+      ],
+      "text": "Complains that support is very slow and that unused services were not refunded.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aec41d93bd7407363c6ca71",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aec41d93bd7407363c6ca71",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-render-6aeb34",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "You'll end up needing a lawyer.",
+      "titleI18n": [
+        "You'll end up needing a lawyer.",
+        "결국 변호사가 필요해진다"
+      ],
+      "summary": [
+        "Calls the price-to-performance ratio unacceptable, says they were billed for an unused month and could not cancel or delete the account.",
+        "가성비가 용납되지 않으며 쓰지 않은 달에도 청구됐고 해지·계정 삭제가 불가능했다고 주장."
+      ],
+      "text": "Calls the price-to-performance ratio unacceptable, says they were billed for an unused month and could not cancel or delete the account.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aeb34d633b5acab11b00f8b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aeb34d633b5acab11b00f8b",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-render-6acd1b",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible experience with Render.",
+      "titleI18n": [
+        "Terrible experience with Render.",
+        "렌더와의 끔찍한 경험"
+      ],
+      "summary": [
+        "After six days the only support reply was an AI message apologising that nobody had responded.",
+        "6일이 지나도록 받은 유일한 지원 답변이 사람이 답하지 못해 미안하다는 AI 메시지였다고 밝힘."
+      ],
+      "text": "After six days the only support reply was an AI message apologising that nobody had responded.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6acd1b88d032a3beb99697f8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acd1b88d032a3beb99697f8",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-render-6aba96",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charge you money for services you didnt know about",
+      "titleI18n": [
+        "Charge you money for services you didnt know about",
+        "몰랐던 서비스 요금을 청구"
+      ],
+      "summary": [
+        "Says bandwidth billing is not disclosed up front (an automatic $15 charge) and that removing a card also costs money.",
+        "대역폭 요금이 사전에 안내되지 않아 15달러가 자동 청구됐고 카드 삭제에도 비용이 든다고 주장."
+      ],
+      "text": "Says bandwidth billing is not disclosed up front (an automatic $15 charge) and that removing a card also costs money.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aba968f8a0d212f2c291ec9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aba968f8a0d212f2c291ec9",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-render-6aa174",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "SUSPENDED - RUN",
+      "titleI18n": [
+        "SUSPENDED - RUN",
+        "정지됨"
+      ],
+      "summary": [
+        "A paying customer who signed up for a security-operations app says the service was suspended shortly after testing began.",
+        "보안 운영 앱을 위해 유료 가입한 고객이 테스트를 시작한 지 얼마 안 돼 서비스가 정지됐다고 주장."
+      ],
+      "text": "A paying customer who signed up for a security-operations app says the service was suspended shortly after testing began.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6aa1740052dd31a35c0a8c5c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa1740052dd31a35c0a8c5c",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-render-6a6351",
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-07-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Gone downhill. Avoid",
+      "titleI18n": [
+        "Gone downhill. Avoid",
+        "갈수록 나빠짐, 피하세요"
+      ],
+      "summary": [
+        "Long-time user says the service went down with nothing in metrics, logs or events while support only cited an outage.",
+        "오래 쓴 사용자가 지표·로그·이벤트 어디에도 흔적 없이 서비스가 멈췄고 지원은 장애라는 말만 했다고 밝힘."
+      ],
+      "text": "Long-time user says the service went down with nothing in metrics, logs or events while support only cited an outage.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a6351547f64585f889da104",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a6351547f64585f889da104",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-vercel-6b2fe9",
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged after account deletion, then completely ignored",
+      "titleI18n": [
+        "Charged after account deletion, then completely ignored",
+        "계정 삭제 후 청구, 그리고 완전한 무시"
+      ],
+      "summary": [
+        "Was charged $40 about 6.5 hours after an email confirmed account deletion; the receipt support inbox is unmonitored and the AI agent refuses to open a billing case.",
+        "계정 삭제 확인 메일을 받은 6시간 반 뒤 40달러가 청구됐고, 영수증의 지원 메일함은 모니터링되지 않으며 AI 상담은 청구 케이스를 열지 않는다고 밝힘."
+      ],
+      "text": "Was charged $40 about 6.5 hours after an email confirmed account deletion; the receipt support inbox is unmonitored and the AI agent refuses to open a billing case.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2fe9d7b1f4801184dff03d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2fe9d7b1f4801184dff03d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-vercel-6b2178",
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scam billing and trial period",
+      "titleI18n": [
+        "Scam billing and trial period",
+        "사기성 청구와 체험 기간"
+      ],
+      "summary": [
+        "Says the two-week trial cannot be cancelled before billing because ticket handling takes two to three weeks, calling it a dark pattern.",
+        "2주 체험 기간이 청구 전에 해지할 수 없는 구조라며, 티켓 처리에 2~3주가 걸리는 다크패턴이라고 비판."
+      ],
+      "text": "Says the two-week trial cannot be cancelled before billing because ticket handling takes two to three weeks, calling it a dark pattern.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2178b13c50027ba8592e52",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2178b13c50027ba8592e52",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-vercel-6b17c1",
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "If you go over the limits they block your website for a full month",
+      "titleI18n": [
+        "If you go over the limits they block your website for a full month",
+        "한도를 넘으면 웹사이트를 한 달간 차단"
+      ],
+      "summary": [
+        "Says exceeding the limits blocks the website for a full month, hurting search ranking.",
+        "한도를 초과하면 웹사이트가 한 달간 차단돼 검색 순위가 망가진다고 주장."
+      ],
+      "text": "Says exceeding the limits blocks the website for a full month, hurting search ranking.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b17c16df906705dedf63fb9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b17c16df906705dedf63fb9",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-vercel-6b0e91",
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Completely unacceptable service",
+      "titleI18n": [
+        "Completely unacceptable service",
+        "전혀 받아들일 수 없는 서비스"
+      ],
+      "summary": [
+        "An abuse report with proof about a cloned client website was ignored for weeks while the fake site stayed live.",
+        "고객사 사이트를 복제한 사이트에 대한 증거 포함 신고가 몇 주째 무시되고 가짜 사이트가 계속 운영됐다고 주장."
+      ],
+      "text": "An abuse report with proof about a cloned client website was ignored for weeks while the fake site stayed live.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b0e9185d92325a346aad814",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0e9185d92325a346aad814",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-vercel-6acaa3",
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This is the company from HELL",
+      "titleI18n": [
+        "This is the company from HELL",
+        "지옥에서 온 회사"
+      ],
+      "summary": [
+        "Says repeated cancellation attempts were ignored, billing continued and a card dispute did not stop the charges.",
+        "여러 번 해지하려 했지만 무시됐고 카드사 분쟁 후에도 청구가 계속됐다고 주장."
+      ],
+      "text": "Says repeated cancellation attempts were ignored, billing continued and a card dispute did not stop the charges.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6acaa33bfa9f11f07db39d2f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acaa33bfa9f11f07db39d2f",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-vercel-6ab699",
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Vercel's tools enable Phishing/Extortion/Theft",
+      "titleI18n": [
+        "Vercel's tools enable Phishing/Extortion/Theft",
+        "버셀 도구가 피싱·갈취·절도에 악용된다"
+      ],
+      "summary": [
+        "Argues Vercel does little proactively to stop phishing and financial theft hosted on its platform.",
+        "버셀이 플랫폼에서 벌어지는 피싱과 금융 사기를 적극적으로 막지 않는다고 비판."
+      ],
+      "text": "Argues Vercel does little proactively to stop phishing and financial theft hosted on its platform.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ab699b68fc767da7cc9f61b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab699b68fc767da7cc9f61b",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-vercel-6af1e4",
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "really good service , easy to navigate",
+      "titleI18n": [
+        "really good service , easy to navigate",
+        "정말 좋은 서비스, 쓰기 편함"
+      ],
+      "summary": [
+        "Positive review: the platform made it possible to run an online business at an affordable price.",
+        "합리적인 가격으로 온라인 비즈니스를 운영할 수 있게 해줬다는 긍정 후기."
+      ],
+      "text": "Positive review: the platform made it possible to run an online business at an affordable price.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6af1e4d8f3f9c4644a1872a8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af1e4d8f3f9c4644a1872a8",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-netlify-6b2bd5",
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Dashboard locked for non-payment while billing page says Free plan, invoice Paid, no overdue invoices",
+      "titleI18n": [
+        "Dashboard locked for non-payment while billing page says Free plan, invoice Paid, no overdue invoices",
+        "미납으로 대시보드 잠김, 그러나 청구 페이지는 무료 플랜·결제 완료·연체 없음"
+      ],
+      "summary": [
+        "Dashboard restricted for claimed non-payment while the billing page showed a Free plan, a paid $9 invoice and no overdue invoices, blocking access to project files.",
+        "미납을 이유로 대시보드가 제한됐지만 청구 페이지에는 무료 플랜, 9달러 결제 완료, 연체 없음으로 나와 프로젝트 파일에 접근할 수 없었다고 주장."
+      ],
+      "text": "Dashboard restricted for claimed non-payment while the billing page showed a Free plan, a paid $9 invoice and no overdue invoices, blocking access to project files.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2bd56f2fe1a82bc7d09c5d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2bd56f2fe1a82bc7d09c5d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-netlify-6b2aa5",
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Domain expired, site down a week, only bot replies from support",
+      "titleI18n": [
+        "Domain expired, site down a week, only bot replies from support",
+        "도메인 만료로 사이트 일주일 중단, 지원은 봇 답변뿐"
+      ],
+      "summary": [
+        "A client domain bought through Netlify expired after an auto-renew failure; the dashboard could not renew it and support replied only with automated messages for a week.",
+        "넷리파이에서 구매한 고객 도메인이 자동 갱신 실패 후 만료돼 고객사 사이트가 일주일간 끊겼고, 대시보드로 갱신할 수 없어 지원에 맡겼지만 일주일간 자동 답변만 받았다고 주장."
+      ],
+      "text": "A client domain bought through Netlify expired after an auto-renew failure; the dashboard could not renew it and support replied only with automated messages for a week.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b2aa5d58d66ff7109790744",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2aa5d58d66ff7109790744",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-netlify-6b22f9",
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Free plan limits not clear",
+      "titleI18n": [
+        "Free plan limits not clear",
+        "무료 플랜 한도가 불명확"
+      ],
+      "summary": [
+        "Free plan credit limits were not clear up front; the site used its allowance, deploys paused and the reset date could not be confirmed, so they moved hosting.",
+        "무료 플랜 크레딧 한도가 사전에 명확하지 않아 배포가 멈췄고 초기화 날짜도 확인할 수 없어 호스팅을 옮겼다고 밝힘."
+      ],
+      "text": "Free plan credit limits were not clear up front; the site used its allowance, deploys paused and the reset date could not be confirmed, so they moved hosting.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b22f950476ded218f1fa76d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b22f950476ded218f1fa76d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-netlify-6b0c1d",
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-11-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Convenient but expensive",
+      "titleI18n": [
+        "Convenient but expensive",
+        "편리하지만 비쌈"
+      ],
+      "summary": [
+        "Building a small business site was easy and fast, but credits deplete very quickly and bandwidth is small, making the reviewer consider switching.",
+        "소규모 비즈니스 사이트 제작은 쉽고 빨랐지만 크레딧이 너무 빨리 소진되고 대역폭도 작아 이전을 고려한다고 평가."
+      ],
+      "text": "Building a small business site was easy and fast, but credits deplete very quickly and bandwidth is small, making the reviewer consider switching.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b0c1d5230135431ad0224b9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0c1d5230135431ad0224b9",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-netlify-6adbef",
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Credit usage rip off",
+      "titleI18n": [
+        "Credit usage rip off",
+        "크레딧 사용료 바가지"
+      ],
+      "summary": [
+        "Says Database Compute is billed at a minimum of 25% CPU plus 1GB RAM, so Pro credits run out in about 13 days even with no customers and the site is shut down.",
+        "데이터베이스 컴퓨트가 최소 CPU 25%와 RAM 1GB 기준으로 청구돼 고객이 없어도 Pro 크레딧이 13일 만에 소진되고 사이트가 닫힌다고 주장."
+      ],
+      "text": "Says Database Compute is billed at a minimum of 25% CPU plus 1GB RAM, so Pro credits run out in about 13 days even with no customers and the site is shut down.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6adbef3d5acada80e9736567",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adbef3d5acada80e9736567",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-netlify-6ae355",
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paid for priority support. Nearly two weeks later, still no meaningful resolution",
+      "titleI18n": [
+        "Paid for priority support. Nearly two weeks later, still no meaningful resolution",
+        "유료 우선 지원을 결제했지만 2주 가까이 의미 있는 해결 없음"
+      ],
+      "summary": [
+        "Upgraded to a paid plan partly for priority email support, yet nearly two weeks later there was still no meaningful resolution.",
+        "우선 이메일 지원을 위해 유료 플랜으로 올렸지만 2주 가까이 지나도 의미 있는 해결을 받지 못했다고 주장."
+      ],
+      "text": "Upgraded to a paid plan partly for priority email support, yet nearly two weeks later there was still no meaningful resolution.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ae3552b6d22952be09014ad",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae3552b6d22952be09014ad",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-netlify-6ac509",
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account suspended without warning, and 3 days with no working site",
+      "titleI18n": [
+        "Account suspended without warning, and 3 days with no working site",
+        "예고 없이 계정 정지, 사흘간 사이트 작동 불가"
+      ],
+      "summary": [
+        "After connecting an external domain the DNS instructions did not work, the site never resolved and the account was suspended with no prior warning or explanation.",
+        "외부 도메인을 연결했지만 DNS 안내대로 해도 사이트가 열리지 않았고 예고나 설명 없이 계정이 정지됐다고 주장."
+      ],
+      "text": "After connecting an external domain the DNS instructions did not work, the site never resolved and the account was suspended with no prior warning or explanation.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ac509766fa6b0dd5cbc4ad4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac509766fa6b0dd5cbc4ad4",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-digitalocean-6b0a6f",
+      "companyId": "digitalocean",
+      "company": "DigitalOcean",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I deeply regret my decision to purchase",
+      "titleI18n": [
+        "I deeply regret my decision to purchase",
+        "구매 결정을 깊이 후회함"
+      ],
+      "summary": [
+        "Regrets spending several dozen dollars on a service they could not properly access or use.",
+        "제대로 접근하거나 사용할 수 없는 서비스에 수십 달러를 썼다며 후회한다고 밝힘."
+      ],
+      "text": "Regrets spending several dozen dollars on a service they could not properly access or use.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b0a6f2f7ac42c033c1febca",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0a6f2f7ac42c033c1febca",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-digitalocean-6aca4c",
+      "companyId": "digitalocean",
+      "company": "DigitalOcean",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Deletion of production data without sufficient time to respond",
+      "titleI18n": [
+        "Deletion of production data without sufficient time to respond",
+        "대응할 시간 없이 프로덕션 데이터 삭제"
+      ],
+      "summary": [
+        "Says their card on file expired while travelling and DigitalOcean deleted their production database with all user and application data.",
+        "출장 중 등록 카드가 만료됐는데 디지털오션이 사용자·애플리케이션 데이터가 담긴 프로덕션 DB를 삭제했다고 주장."
+      ],
+      "text": "Says their card on file expired while travelling and DigitalOcean deleted their production database with all user and application data.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aca4c8a3ade7a9ad3f8ce65",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aca4c8a3ade7a9ad3f8ce65",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-digitalocean-6ab034",
+      "companyId": "digitalocean",
+      "company": "DigitalOcean",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "WARNING: They Hold Your Account Hostage for a Selfie & ID",
+      "titleI18n": [
+        "WARNING: They Hold Your Account Hostage for a Selfie & ID",
+        "경고: 셀피와 신분증 없이는 계정을 못 닫게 함"
+      ],
+      "summary": [
+        "When trying to cancel, the reviewer says DigitalOcean refused to close the account and demanded a government ID and a biometric selfie.",
+        "계정을 해지하려 하자 디지털오션이 계정 폐쇄를 거부하고 정부 발급 신분증과 생체 셀피를 요구했다고 주장."
+      ],
+      "text": "When trying to cancel, the reviewer says DigitalOcean refused to close the account and demanded a government ID and a biometric selfie.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ab03449c1acba91ad2ca02a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab03449c1acba91ad2ca02a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-digitalocean-6a8ebd",
+      "companyId": "digitalocean",
+      "company": "DigitalOcean",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Horrendous",
+      "titleI18n": [
+        "Horrendous",
+        "최악"
+      ],
+      "summary": [
+        "Tried to buy the $6 droplet and the account was immediately locked, followed by unhelpful back-and-forth with support.",
+        "6달러 드로플렛을 사려 했는데 계정이 즉시 잠겼고 이후 지원과의 소통이 도움이 되지 않았다고 밝힘."
+      ],
+      "text": "Tried to buy the $6 droplet and the account was immediately locked, followed by unhelpful back-and-forth with support.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6a8ebd793b614f604585471d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8ebd793b614f604585471d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-digitalocean-6a79a5",
+      "companyId": "digitalocean",
+      "company": "DigitalOcean",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "We have cancelled our services April 1st. and digitalocean just keeps billing us",
+      "titleI18n": [
+        "We have cancelled our services April 1st. and digitalocean just keeps billing us",
+        "4월 1일에 해지했는데 계속 청구"
+      ],
+      "summary": [
+        "Cancelled services on April 1 and says DigitalOcean billed them for four more months and did not answer emails.",
+        "4월 1일 서비스를 해지했는데 이후 4개월간 계속 청구됐고 메일에 답이 없었다고 주장."
+      ],
+      "text": "Cancelled services on April 1 and says DigitalOcean billed them for four more months and did not answer emails.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a79a5607d5021607b952950",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a79a5607d5021607b952950",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-digitalocean-6a779e",
+      "companyId": "digitalocean",
+      "company": "DigitalOcean",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Worst experience",
+      "titleI18n": [
+        "Worst experience",
+        "최악의 경험"
+      ],
+      "summary": [
+        "Says apps and databases were deleted without prior notice.",
+        "앱과 데이터베이스가 사전 통지 없이 삭제됐다고 주장."
+      ],
+      "text": "Says apps and databases were deleted without prior notice.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a779e5c00c87196ce7f0dce",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a779e5c00c87196ce7f0dce",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-heroku-6aeb7c",
+      "companyId": "heroku",
+      "company": "Heroku",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "BAD - Since SalesForce purchased them I have major billing complaints",
+      "titleI18n": [
+        "BAD - Since SalesForce purchased them I have major billing complaints",
+        "세일즈포스 인수 후 청구에 큰 문제"
+      ],
+      "summary": [
+        "Describes billing complaints since the Salesforce acquisition: a sales contract that did not match the explanation and cancellation notices not visible in the portal.",
+        "세일즈포스 인수 이후 설명과 다른 계약 조건, 포털에서 보이지 않는 해지 고지 등 청구 문제가 있다고 주장."
+      ],
+      "text": "Describes billing complaints since the Salesforce acquisition: a sales contract that did not match the explanation and cancellation notices not visible in the portal.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aeb7ca432b7deab2269c868",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aeb7ca432b7deab2269c868",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-heroku-6ace17",
+      "companyId": "heroku",
+      "company": "Heroku",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Warning: Unclear Subscription Charges and Difficult Cancellation!",
+      "titleI18n": [
+        "Warning: Unclear Subscription Charges and Difficult Cancellation!",
+        "경고: 불명확한 구독 요금과 어려운 해지"
+      ],
+      "summary": [
+        "Found Heroku charges on a bank statement despite not remembering signing up, and says cancellation was very difficult.",
+        "가입한 기억이 없는데 은행 명세서에 헤로쿠 요금이 찍혔고 해지가 매우 어려웠다고 주장."
+      ],
+      "text": "Found Heroku charges on a bank statement despite not remembering signing up, and says cancellation was very difficult.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ace17485a8c9d55b9b93710",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ace17485a8c9d55b9b93710",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-heroku-6a8634",
+      "companyId": "heroku",
+      "company": "Heroku",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Went to log back into an old Heroku account",
+      "titleI18n": [
+        "Went to log back into an old Heroku account",
+        "오래된 헤로쿠 계정에 다시 로그인하려다"
+      ],
+      "summary": [
+        "Locked out by MFA tied to a lost device; support's identity verification asked for details such as Git commit SHAs.",
+        "분실한 기기와 연결된 MFA 때문에 로그인하지 못했고, 지원이 Git 커밋 SHA 같은 정보를 요구했다고 밝힘."
+      ],
+      "text": "Locked out by MFA tied to a lost device; support's identity verification asked for details such as Git commit SHAs.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a8634bed79f38377ecf60a3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8634bed79f38377ecf60a3",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-heroku-6a6880",
+      "companyId": "heroku",
+      "company": "Heroku",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "no body listens you will need to wait for a month to get a reply",
+      "titleI18n": [
+        "no body listens you will need to wait for a month to get a reply",
+        "아무도 듣지 않으며 답을 받으려면 한 달을 기다려야 함"
+      ],
+      "summary": [
+        "Short complaint that nobody listens and a reply takes about a month.",
+        "아무도 응대하지 않고 답변에 한 달가량 걸린다는 짧은 불만."
+      ],
+      "text": "Short complaint that nobody listens and a reply takes about a month.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a6880c785da16b3347d6fab",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a6880c785da16b3347d6fab",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "render",
+      "company": "Render",
+      "platform": "Trustpilot",
+      "rating": 2.2,
+      "reviewCount": 67,
+      "url": "https://www.trustpilot.com/review/render.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot header showed 2.2 with 67 reviews (2026-12-28)."
+    },
+    {
+      "companyId": "flyio",
+      "company": "Fly.io",
+      "platform": "Trustpilot",
+      "rating": 3.1,
+      "reviewCount": 23,
+      "url": "https://www.trustpilot.com/review/fly.io",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot header showed 3.1 with 23 reviews."
+    },
+    {
+      "companyId": "heroku",
+      "company": "Heroku",
+      "platform": "Trustpilot",
+      "rating": 1.3,
+      "reviewCount": 64,
+      "url": "https://www.trustpilot.com/review/heroku.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot header showed 1.3 with 64 reviews."
+    },
+    {
+      "companyId": "vercel",
+      "company": "Vercel",
+      "platform": "Trustpilot",
+      "rating": 1.6,
+      "reviewCount": 137,
+      "url": "https://www.trustpilot.com/review/vercel.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot header showed 1.6 with 137 reviews."
+    },
+    {
+      "companyId": "netlify",
+      "company": "Netlify",
+      "platform": "Trustpilot",
+      "rating": 1.7,
+      "reviewCount": 98,
+      "url": "https://www.trustpilot.com/review/netlify.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot header showed 1.7 with 98 reviews."
+    },
+    {
+      "companyId": "digitalocean",
+      "company": "DigitalOcean",
+      "platform": "Trustpilot",
+      "rating": 4.6,
+      "reviewCount": 2702,
+      "url": "https://www.trustpilot.com/review/digitalocean.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot header showed 4.6 with 2,702 reviews; page sorted by recency is dominated by recent 5-star support reviews, so low-star samples were taken from the 1-star filter."
+    },
+    {
+      "companyId": "supabase",
+      "company": "Supabase",
+      "platform": "Trustpilot",
+      "rating": 2.1,
+      "reviewCount": 81,
+      "url": "https://www.trustpilot.com/review/supabase.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot header showed 2.1 with 81 reviews; no Supabase review rows were included."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-28",
+    "pages": [],
+    "counts": {
+      "render": 8,
+      "vercel": 7,
+      "netlify": 7,
+      "digitalocean": 6,
+      "heroku": 4
+    }
+  },
+  "brandLogos": {
+    "railway": "/brand/agent-mochi.webp",
+    "render": "",
+    "flyio": "",
+    "heroku": "",
+    "vercel": "",
+    "netlify": "",
+    "digitalocean": "",
+    "supabase": ""
+  },
+  "names": {
+    "railway": "Railway",
+    "render": "Render",
+    "flyio": "Fly.io",
+    "heroku": "Heroku",
+    "vercel": "Vercel",
+    "netlify": "Netlify",
+    "digitalocean": "DigitalOcean",
+    "supabase": "Supabase"
+  },
+  "profiles": {
+    "railway": {
+      "model": [
+        "Cloud Platform as a Service (PaaS) / Developer infrastructure",
+        "클라우드 PaaS · 개발자 인프라"
+      ],
+      "price": [
+        "From $0/mo",
+        "시작가 $0/mo"
+      ],
+      "priceUrl": "https://railway.com/pricing",
+      "difference": [
+        "Railway is an all-in-one intelligent cloud (PaaS) where developers and AI agents deploy apps, databases, workers and cron jobs from a repo or a prompt, with built-in networking, observability, preview environments and usage-based billing.",
+        "Railway는 개발자와 AI 에이전트가 저장소 연결이나 프롬프트만으로 앱·데이터베이스·워커·크론 잡을 배포하고, 네트워킹·관측성·프리뷰 환경·사용량 기반 과금까지 한 곳에서 해결하는 올인원 인텔리전트 클라우드(PaaS)입니다."
+      ]
+    }
+  },
+  "ownId": "railway"
+}

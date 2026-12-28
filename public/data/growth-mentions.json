@@ -1,0 +1,653 @@
+{
+  "checkedAt": "2026-12-28",
+  "contentPages": [
+    [
+      "Home: The all-in-one intelligent cloud provider",
+      "홈: 올인원 인텔리전트 클라우드",
+      "https://railway.com/"
+    ],
+    [
+      "Pricing",
+      "요금제",
+      "https://railway.com/pricing"
+    ],
+    [
+      "Deploy 8,000+ open-source apps and templates",
+      "8,000개 이상 오픈소스 앱·템플릿 원클릭 배포",
+      "https://railway.com/deploy"
+    ],
+    [
+      "Customers",
+      "고객 사례",
+      "https://railway.com/customers"
+    ],
+    [
+      "Enterprise",
+      "엔터프라이즈",
+      "https://railway.com/enterprise"
+    ],
+    [
+      "Railway Agent",
+      "Railway 에이전트",
+      "https://railway.com/agents"
+    ],
+    [
+      "Affiliate Program (15% commission)",
+      "어필리에이트 프로그램(15% 커미션)",
+      "https://railway.com/affiliate-program"
+    ],
+    [
+      "Senior Growth Marketer (careers)",
+      "시니어 그로스 마케터 채용 공고",
+      "https://railway.com/careers/growth-marketer"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Render",
+      "price": "$25/mo (Pro, + compute; Hobby $0)",
+      "free": [
+        "Managed cloud for apps, agents and databases positioned as the modern Heroku alternative; free Hobby tier and team features on Pro.",
+        "앱·에이전트·데이터베이스를 위한 관리형 클라우드로 '현대판 Heroku 대안'을 표방. 무료 Hobby 티어와 Pro의 팀 기능이 특징."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://render.com/pricing",
+      "note": [
+        "Managed cloud for apps, agents and databases positioned as the modern Heroku alternative; free Hobby tier and team features on Pro.",
+        "앱·에이전트·데이터베이스를 위한 관리형 클라우드로 '현대판 Heroku 대안'을 표방. 무료 Hobby 티어와 Pro의 팀 기능이 특징."
+      ]
+    },
+    {
+      "name": "Heroku",
+      "price": "$5/mo (Eco dyno; Basic $7/mo)",
+      "free": [
+        "Salesforce-owned legacy PaaS built on git-push dynos; Railway runs a dedicated migration page at railway.com/heroku.",
+        "세일즈포스가 소유한 git push 기반의 전통적 PaaS. Railway는 railway.com/heroku에 전용 마이그레이션 페이지를 운영."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.heroku.com/pricing",
+      "note": [
+        "Salesforce-owned legacy PaaS built on git-push dynos; Railway runs a dedicated migration page at railway.com/heroku.",
+        "세일즈포스가 소유한 git push 기반의 전통적 PaaS. Railway는 railway.com/heroku에 전용 마이그레이션 페이지를 운영."
+      ]
+    },
+    {
+      "name": "Fly.io",
+      "price": "$0/mo + usage (includes $5 of usage)",
+      "free": [
+        "Global micro-VM platform for running app servers close to users; usage-based with a small free allowance.",
+        "사용자 가까이에서 앱 서버를 돌리는 글로벌 마이크로 VM 플랫폼. 소액 무료 크레딧이 포함된 사용량 기반 과금."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://fly.io/pricing",
+      "note": [
+        "Global micro-VM platform for running app servers close to users; usage-based with a small free allowance.",
+        "사용자 가까이에서 앱 서버를 돌리는 글로벌 마이크로 VM 플랫폼. 소액 무료 크레딧이 포함된 사용량 기반 과금."
+      ]
+    },
+    {
+      "name": "Vercel",
+      "price": "$20/mo (Pro)",
+      "free": [
+        "Frontend cloud for Next.js and web apps now expanding into agents and AI infrastructure; the benchmark for frontend deploy experience.",
+        "Next.js와 웹앱을 위한 프론트엔드 클라우드로, 최근 에이전트·AI 인프라로 확장 중. 프론트엔드 배포 경험의 벤치마크."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vercel.com/pricing",
+      "note": [
+        "Frontend cloud for Next.js and web apps now expanding into agents and AI infrastructure; the benchmark for frontend deploy experience.",
+        "Next.js와 웹앱을 위한 프론트엔드 클라우드로, 최근 에이전트·AI 인프라로 확장 중. 프론트엔드 배포 경험의 벤치마크."
+      ]
+    },
+    {
+      "name": "Netlify",
+      "price": "$9/mo (Personal; Free $0)",
+      "free": [
+        "Web platform for frontend deploys, previews and serverless functions with credit-based pricing; the only large peer growing traffic in Nov 2026.",
+        "프론트엔드 배포·프리뷰·서버리스 함수를 제공하는 웹 플랫폼으로 크레딧 기반 과금. 2026년 11월 대형 경쟁사 중 유일하게 트래픽이 증가."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.netlify.com/pricing/",
+      "note": [
+        "Web platform for frontend deploys, previews and serverless functions with credit-based pricing; the only large peer growing traffic in Nov 2026.",
+        "프론트엔드 배포·프리뷰·서버리스 함수를 제공하는 웹 플랫폼으로 크레딧 기반 과금. 2026년 11월 대형 경쟁사 중 유일하게 트래픽이 증가."
+      ]
+    },
+    {
+      "name": "Koyeb",
+      "price": "$29/mo (Pro, + compute)",
+      "free": [
+        "Serverless cloud for apps, APIs and databases on microVMs and GPUs, aimed at developers who want scale-to-zero simplicity.",
+        "마이크로 VM과 GPU 위에서 앱·API·데이터베이스를 돌리는 서버리스 클라우드. 제로 스케일링의 단순함을 원하는 개발자 대상."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.koyeb.com/pricing",
+      "note": [
+        "Serverless cloud for apps, APIs and databases on microVMs and GPUs, aimed at developers who want scale-to-zero simplicity.",
+        "마이크로 VM과 GPU 위에서 앱·API·데이터베이스를 돌리는 서버리스 클라우드. 제로 스케일링의 단순함을 원하는 개발자 대상."
+      ]
+    },
+    {
+      "name": "Northflank",
+      "price": "Usage-based from $0.01667/vCPU-hour; free sandbox up to $20/mo resources",
+      "free": [
+        "Self-serve PaaS and bring-your-own-cloud platform for services, jobs and databases, targeting teams with scale and compliance needs.",
+        "서비스·잡·데이터베이스를 위한 셀프서브 PaaS 및 BYOC 플랫폼. 확장성과 컴플라이언스가 필요한 팀을 겨냥."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://northflank.com/pricing",
+      "note": [
+        "Self-serve PaaS and bring-your-own-cloud platform for services, jobs and databases, targeting teams with scale and compliance needs.",
+        "서비스·잡·데이터베이스를 위한 셀프서브 PaaS 및 BYOC 플랫폼. 확장성과 컴플라이언스가 필요한 팀을 겨냥."
+      ]
+    },
+    {
+      "name": "DigitalOcean App Platform",
+      "price": "App Platform from $0/mo",
+      "free": [
+        "Managed app hosting inside DigitalOcean's broader cloud of droplets, databases and storage; strong price-led appeal to small teams.",
+        "드롭릿·데이터베이스·스토리지로 이어지는 디지털오션 클라우드 안의 관리형 앱 호스팅. 소규모 팀에 가격 매력이 강함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.digitalocean.com/pricing",
+      "note": [
+        "Managed app hosting inside DigitalOcean's broader cloud of droplets, databases and storage; strong price-led appeal to small teams.",
+        "드롭릿·데이터베이스·스토리지로 이어지는 디지털오션 클라우드 안의 관리형 앱 호스팅. 소규모 팀에 가격 매력이 강함."
+      ]
+    },
+    {
+      "name": "Coolify",
+      "price": "Cloud from $5/mo; self-hosted free",
+      "free": [
+        "Open-source, self-hostable Heroku/Vercel/Netlify alternative that runs on your own servers, with a paid managed cloud.",
+        "내 서버에서 돌리는 오픈소스 셀프호스팅 Heroku·Vercel·Netlify 대안. 유료 관리형 클라우드도 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://coolify.io/pricing",
+      "note": [
+        "Open-source, self-hostable Heroku/Vercel/Netlify alternative that runs on your own servers, with a paid managed cloud.",
+        "내 서버에서 돌리는 오픈소스 셀프호스팅 Heroku·Vercel·Netlify 대안. 유료 관리형 클라우드도 제공."
+      ]
+    },
+    {
+      "name": "Dokploy",
+      "price": "Cloud Hobby $19.99/mo",
+      "free": [
+        "Open-source self-hosted PaaS for one-click Docker deploys, with fixed-price cloud server plans.",
+        "원클릭 도커 배포를 위한 오픈소스 셀프호스팅 PaaS. 정액제 클라우드 서버 요금제를 함께 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://dokploy.com/pricing",
+      "note": [
+        "Open-source self-hosted PaaS for one-click Docker deploys, with fixed-price cloud server plans.",
+        "원클릭 도커 배포를 위한 오픈소스 셀프호스팅 PaaS. 정액제 클라우드 서버 요금제를 함께 제공."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Railway hosting is deeply unreliable",
+        "Railway hosting is deeply unreliable"
+      ],
+      "url": "https://www.reddit.com/r/webdev/comments/1xbsssb/railway_hosting_is_deeply_unreliable/",
+      "note": [
+        "96 upvotes, 107 comments: user says two separate incidents and a major outage left them unable to deploy for over 24 hours and asks for a more stable alternative.",
+        "업보트 96, 댓글 107개. 이틀간 두 차례 사고와 대규모 장애로 24시간 넘게 배포하지 못했다며 더 안정적인 대안을 묻는 글."
+      ]
+    },
+    {
+      "title": [
+        "Railway's security incident is more serious than a normal outage. Customer environment variables may have been exposed.",
+        "Railway's security incident is more serious than a normal outage. Customer environment variables may have been exposed."
+      ],
+      "url": "https://www.reddit.com/r/devops/comments/1xc6bbp/railways_security_incident_is_more_serious_than_a/",
+      "note": [
+        "102 upvotes, 230 comments: one of the largest threads during the breach, discussing exposed env vars and what users should rotate.",
+        "업보트 102, 댓글 230개. 유출 당시 가장 큰 스레드 중 하나로, 노출된 환경변수와 교체 대상을 논의."
+      ]
+    },
+    {
+      "title": [
+        "Railway Security Incident",
+        "Railway Security Incident"
+      ],
+      "url": "https://www.reddit.com/r/webdev/comments/1xc0vuy/railway_security_incident/",
+      "note": [
+        "35 upvotes, 38 comments: points users to Railway's security disclosure and urges changing environment variables.",
+        "업보트 35, 댓글 38개. 레일웨이 보안 공지를 공유하며 환경변수 교체를 권고."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/railwayapp",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://twitter.com/Railway",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/railwayapp",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "G2",
+      "url": "https://www.g2.com/products/railway/reviews",
+      "kind": [
+        "Review platform",
+        "리뷰 플랫폼"
+      ]
+    },
+    {
+      "name": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/railway.com",
+      "kind": [
+        "Review platform",
+        "리뷰 플랫폼"
+      ]
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "kind": [
+        "Review platform",
+        "리뷰 플랫폼"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Email capture on template pages",
+        "템플릿 페이지 이메일 수집"
+      ],
+      "body": [
+        "Railway lists one-click deploy templates and an Open Source Partner Program, but the plan found no lead capture step on template pages. Whatever the audit confirms, the posting names lead capture as a program a hire may own.",
+        "Railway는 원클릭 배포 템플릿과 오픈소스 파트너 프로그램을 운영하지만, 템플릿 페이지에는 리드 수집 단계가 없습니다. 공고는 리드 수집을 직접 맡을 수 있는 프로그램으로 꼽습니다."
+      ],
+      "hypothesis": [
+        "Adding a simple email offer with docs and a starter template on template pages will turn more template browsers into signups.",
+        "템플릿 페이지에 문서와 스타터 템플릿을 주는 간단한 이메일 제안을 넣으면 템플릿 방문자의 가입 전환이 높아집니다."
+      ],
+      "test": [
+        "A/B on template pages: current page vs page with an email capture block, 50/50 traffic, run four weeks or until 200 captured emails.",
+        "템플릿 페이지 A/B: 현재 페이지 대 이메일 수집 블록 추가 페이지, 50/50 분배, 4주 또는 200건 수집까지."
+      ],
+      "kpi": [
+        "Template page to signup rate and captured emails per 1,000 views.",
+        "템플릿 페이지 대비 가입 전환율과 1,000뷰당 수집 이메일 수."
+      ],
+      "guardrail": [
+        "Template deploy completion rate must not drop.",
+        "템플릿 배포 완료율이 떨어지면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [
+          "templates-no-lead-capture"
+        ],
+        "reviewTopics": [
+          "templates"
+        ],
+        "pages": [
+          2,
+          3
+        ],
+        "keywords": 4,
+        "competitors": true,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Homepage headline variant test",
+        "홈페이지 헤드라인 실험"
+      ],
+      "body": [
+        "The homepage currently leads with agent-led shipping language and an Express release banner. A second, plain deploy-simplicity headline may reach developers who arrive from search rather than direct traffic.",
+        "현재 홈페이지는 에이전트 중심 배포 문구와 Express 릴리스 배너를 내세웁니다. 더 평이한 배포 간편함 헤드라인은 직접 유입보다 검색으로 온 개발자에게 더 잘 맞을 수 있습니다."
+      ],
+      "hypothesis": [
+        "A headline focused on deploying without managing servers will raise landing to signup rate for search and referral traffic.",
+        "서버 관리 없이 배포를 강조한 헤드라인이 검색과 추천 유입의 가입 전환율을 높입니다."
+      ],
+      "test": [
+        "A/B on the homepage hero: current headline vs deploy-simplicity variant, 50/50, four weeks, segment by traffic source.",
+        "홈페이지 상단 A/B: 현재 문구 대 배포 간편함 안, 50/50, 4주, 유입 경로별 구분."
+      ],
+      "kpi": [
+        "Landing to signup_started rate by source.",
+        "유입 경로별 랜딩 대비 가입 시작 전환율."
+      ],
+      "guardrail": [
+        "Bounce rate on the variant must not rise more than 2 points.",
+        "실험군 이탈률이 2포인트 이상 오르면 중단."
+      ],
+      "evidence": {
+        "audit": [
+          "home-hero-clarity"
+        ],
+        "reviewTopics": [
+          "ease of deploy"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Answer pages for agent deploy questions",
+        "에이전트 배포 질문 응답 페이지"
+      ],
+      "body": [
+        "Railway now ships agent tooling through agents.railway.com with CLI, skill and MCP setup. Developers ask how to deploy from coding agents, and search plus AI answers are where those questions start.",
+        "Railway는 agents.railway.com으로 CLI, 스킬, MCP 설치를 안내합니다. 개발자는 코딩 에이전트에서 배포하는 방법을 묻고, 그 질문은 검색과 AI 답변에서 시작됩니다."
+      ],
+      "hypothesis": [
+        "Publishing answer-ready pages with schema and docs links will earn more search entrances and AI citations for agent deploy questions.",
+        "스키마와 문서 링크를 갖춘 답변형 페이지는 에이전트 배포 질문에서 검색 유입과 AI 인용을 늘립니다."
+      ],
+      "test": [
+        "Publish five answer pages, compare their organic entrances and AI referral sessions against five matched existing docs pages over eight weeks.",
+        "답변 페이지 5개를 발행하고 기존 문서 페이지 5개와 8주간 자연 유입과 AI 유입 세션을 비교."
+      ],
+      "kpi": [
+        "Organic entrances and AI referral sessions per new answer page.",
+        "신규 답변 페이지당 자연 유입과 AI 유입 세션."
+      ],
+      "guardrail": [
+        "Existing docs pages must keep their rankings.",
+        "기존 문서 페이지 순위가 유지되어야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "aeo-missing-answer-pages"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          4
+        ],
+        "keywords": 5,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Partner program calculator and referral pilot",
+        "파트너 프로그램 계산기와 추천 파일럿"
+      ],
+      "body": [
+        "The partner page promises 25% commission on template deployments, split as 15% base plus 10% with support. A concrete earnings example could make the offer easier to act on for open source builders.",
+        "파트너 페이지는 템플릿 배포마다 25% 수수료, 기본 15%에 지원 포함 10% 추가를 안내합니다. 구체적 수익 예시는 오픈소스 빌더의 참여 결정을 쉽게 만듭니다."
+      ],
+      "hypothesis": [
+        "Adding an earnings example and a short application form on the partner page will raise partner applications from qualified builders.",
+        "파트너 페이지에 수익 예시와 짧은 신청 폼을 넣으면 자격을 갖춘 빌더의 신청이 늘어납니다."
+      ],
+      "test": [
+        "A/B on the partner page: current page vs page with calculator and short form, 50/50, six weeks.",
+        "파트너 페이지 A/B: 현재 페이지 대 계산기와 짧은 폼 추가, 50/50, 6주."
+      ],
+      "kpi": [
+        "Partner applications per 1,000 partner page views.",
+        "파트너 페이지 1,000뷰당 신청 수."
+      ],
+      "guardrail": [
+        "No change to the published commission terms.",
+        "공개된 수수료 조건은 바꾸지 않습니다."
+      ],
+      "evidence": {
+        "audit": [
+          "partners-no-calculator"
+        ],
+        "reviewTopics": [
+          "partnerships"
+        ],
+        "pages": [
+          5
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Plan choice helper on pricing",
+        "요금제 선택 도우미 실험"
+      ],
+      "body": [
+        "Pricing lists Free, Hobby at 5 dollars minimum usage with monthly credits, Pro at 20 dollars and custom Enterprise. Developers comparing plans may hesitate between Hobby and Pro.",
+        "요금 페이지는 무료, 월 크레딧이 포함된 최소 5달러 Hobby, 20달러 Pro, 맞춤 Enterprise를 안내합니다. 요금제를 비교하는 개발자는 Hobby와 Pro 사이에서 망설일 수 있습니다."
+      ],
+      "hypothesis": [
+        "A short usage-based recommendation above the plan table will move more trial users to a paid plan.",
+        "요금표 위에 사용량 기반 추천을 넣으면 체험 사용자의 유료 전환이 늘어납니다."
+      ],
+      "test": [
+        "A/B on pricing: current layout vs layout with a three-question usage helper, 50/50, four weeks.",
+        "요금 페이지 A/B: 현재 구성 대 3문항 사용량 도우미 추가, 50/50, 4주."
+      ],
+      "kpi": [
+        "Pricing page to paid upgrade rate.",
+        "요금 페이지 대비 유료 업그레이드율."
+      ],
+      "guardrail": [
+        "No plan names or prices are presented differently from the table.",
+        "요금표와 다른 요금 안내가 나오면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-plan-choice"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [
+          6
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Out-of-home pilot near developer hubs",
+        "개발자 밀집 지역 옥외 광고 파일럿"
+      ],
+      "body": [
+        "Direct traffic is 65.2 percent of visits in Vaneform's November 2026 estimate and display ads only 0.5 percent, so paid surfaces are mostly untested for Railway. The posting explicitly names out-of-home advertising as a channel to expand.",
+        "Vaneform의 2026년 11월 추정에서 직접 유입이 65.2%, 디스플레이 광고는 0.5%에 그쳐 유료 지면은 사실상 검증되지 않았습니다. 공고는 옥외 광고를 확장할 채널로 직접 언급합니다."
+      ],
+      "hypothesis": [
+        "A small out-of-home and paid social pilot with tracked URLs will lift branded search and signups in the target city.",
+        "추적 URL을 붙인 소규모 옥외·유료 소셜 파일럿이 대상 도시의 브랜드 검색과 가입을 늘립니다."
+      ],
+      "test": [
+        "Pilot in one developer-heavy city for four weeks with a capped budget, compare branded search and signups to a matched control city.",
+        "개발자 밀집 도시 한 곳에서 4주 예산 상한 파일럿, 통제 도시와 브랜드 검색 및 가입 비교."
+      ],
+      "kpi": [
+        "Branded search lift and cost per signup during the pilot.",
+        "파일럿 기간 브랜드 검색 증가와 가입당 비용."
+      ],
+      "guardrail": [
+        "Stop when spend cap is reached or cost per signup exceeds paid search baseline.",
+        "예산 상한 도달 또는 가입당 비용이 유료 검색 기준을 넘으면 중단."
+      ],
+      "evidence": {
+        "audit": [],
+        "reviewTopics": [],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": false
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#4c6ef5",
+      "match": "railway"
+    },
+    {
+      "id": "deploy",
+      "name": [
+        "Deploy and hosting",
+        "배포·호스팅"
+      ],
+      "color": "#5c7cfa",
+      "match": "deploy|hosting|host|paas|heroku|render|fly\\.io|vercel|netlify|docker"
+    },
+    {
+      "id": "templates",
+      "name": [
+        "Templates",
+        "템플릿"
+      ],
+      "color": "#b7791f",
+      "match": "template|starter|boilerplate|example app|starter kit"
+    },
+    {
+      "id": "agents",
+      "name": [
+        "AI agents",
+        "AI 에이전트"
+      ],
+      "color": "#7048e8",
+      "match": "ai agent|coding agent|mcp|claude code|cursor|copilot|agentic|llm"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing and cost",
+        "요금·비용"
+      ],
+      "color": "#c0562f",
+      "match": "pricing|price|cost|free|credits|billing|discount|promo"
+    },
+    {
+      "id": "docs",
+      "name": [
+        "Docs and how-to",
+        "문서·사용법"
+      ],
+      "color": "#6b7280",
+      "match": "docs|documentation|how to|guide|error|fix|troubleshoot|tutorial"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#868e96",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "deploy",
+    "templates",
+    "agents",
+    "pricing",
+    "docs",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}
